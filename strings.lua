@@ -4199,6 +4199,7 @@ STRINGS =
         RECORD_DRSTYLE = "D.R. Style",
         RECORD_EFS = "E.F.S.",
         RECORD_HALLOWEDNIGHTS = "Hallowed Night",
+        RECORD_ADVENT = "Winter's Feast",
 
         WOOD_CHAIR = "Wooden Chair",
         WOOD_STOOL = "Wooden Stool",
@@ -9522,6 +9523,18 @@ STRINGS.UI =
 		CHANGE_MESSAGE = "Change Message",
     },
 
+    SOFTWARE_KEYBOARD =
+    {
+		SELECT = "Select",
+		BACKSPACE = "Backspace",
+		SPACE = "Space",
+		SHIFT = "Shift",
+		LEFT = "Left",
+		RIGHT = "Right",
+		OK = "OK",
+		CANCEL = "Cancel",
+    },
+
     BOAT =
     {
         HEALTH = "Boat Health: ",
@@ -9781,6 +9794,7 @@ STRINGS.UI =
             "Garnet (G50) Syberg-Olsen",
             "Omar Al-Saadi",
             "Nathan Bosia",
+			"Hailey Sato",
         },
 
         ALTGAMES =
@@ -10368,6 +10382,37 @@ STRINGS.UI =
             LAVAARENA = "Challenge Battlemaster Pugna's warriors in this limited-time event!",
             QUAGMIRE = "Prepare offerings for the Altar of Gnaw in this limited-time event!",
         },
+        GAMESHARE = "Start GameShare",
+        GAMESHARE_STOP = "Stop GameShare",
+        GAMESHARE_LOGOUT_TITLE = "GameShare Active",
+        GAMESHARE_LOGOUT_BODY = "Logging out will end your GameShare session. Do you want to continue?",
+        GAMESHARE_UNAVAILABLE_TITLE = "GameShare Unavailable",
+        GAMESHARE_UNAVAILABLE_SPLITSCREEN_BODY = "GameShare cannot be started while a second player is present.\n\nPlease remove the second player and try again.",
+        GAMESHARE_UNAVAILABLE_UGC_BODY = "GameShare is disabled due to parental control settings for your account.",
+        GAMESHARE_UNAVAILABLE_BROWSE_TITLE = "Game Browser Disabled",
+        GAMESHARE_UNAVAILABLE_BROWSE_BODY = "The game browser is unavailable while GameShare is active. Please use \"Host Game\" to start a game (or end GameShare to browse games).",
+        GAMESHARE_UNAVAILABLE_INVITE_BODY = "You cannot join an invited game while GameShare is active.",
+        GAMESHARE_UNAVAILABLE_DIRECT_JOIN_BODY = "You cannot join this game while GameShare is active.",
+        GAMESHARE_LOGIN_BODY = "Logging in will end your GameShare session. Do you want to continue?",
+        GAMESHARE_COMMERCE_TITLE = "GameShare Active",
+        GAMESHARE_COMMERCE_BODY = "This feature is unavailable while GameShare is active.",
+
+        GAMESHARE_ONLINE_UNAVAILABLE_TITLE = "Online Play Unavailable",
+        GAMESHARE_OFFLINE_ONLY = "GameShare is limited to Offline Play only.",
+        GAMESHARE_LOCAL_PLAY_LIMITED_TITLE = "Local Play Limited",
+        GAMESHARE_WARNING_LOCAL_LAN = "This server will be limited to you and your GameShare guest. Players will not be able to receive or use Collection Items in this world.",
+        GAMESHARE_MODE_SELECTION_TITLE = "Start GameShare",
+        GAMESHARE_MODE_SELECTION_BODY = "How would you like to start GameShare?",
+        GAMESHARE_MODE_GAMECHAT = "GameChat",
+        GAMESHARE_MODE_NEARBY = "Nearby",
+        TOOLTIP_GAMESHARE = "Invite a guest to play together via GameShare",
+
+        -- Guideline 0118 prohibits directly prompting a purchase: these must state that
+        -- the upgrade exists, never tell the player to buy it.
+        SWITCH2_UPGRADE = "Nintendo Switch 2 Edition",
+        TOOLTIP_SWITCH2_UPGRADE = "The Nintendo Switch 2 Edition upgrade pack is available in Nintendo eShop",
+
+
         TOOLTIP_BROWSE = "Browse all servers",
         TOOLTIP_QUICKJOIN = "Jump in and start playing",
         TOOLTIP_HOST = "Start your own server",
@@ -10414,6 +10459,10 @@ STRINGS.UI =
 		STATUS_ONLINE = "Signed In",
 		PLAYER_2_PRESS_START_PREFIX = "PRESS",
 		PLAYER_2_PRESS_START_POSTFIX = "TO JOIN",
+		PLAYER_2_EULA_PROMPT_PREFIX = "PRESS",
+		PLAYER_2_EULA_PROMPT_POSTFIX = "TO SIGN THE AGREEMENT",
+		PLAYER_2_SIGN_IN_PROMPT_PREFIX = "PRESS",
+		PLAYER_2_SIGN_IN_PROMPT_POSTFIX = "TO SIGN IN",
 
         PLAYER_2_CONTROLLER_DISCONNECTED = "CONTROLLER 2 DISCONNECTED",
         XB1_PLAYER_2_CONTROLLER_DISCONNECTED = "GAMEPAD 2 DISCONNECTED",
@@ -11094,6 +11143,9 @@ STRINGS.UI =
         MOVEMENTPREDICTION_ENABLED = "Predictive",
         MOVEMENTPREDICTION_DISABLED = "None",
 		TARGETLOCKING = "Target Locking:",
+		RENDERQUALITY = "Render Quality:",
+		RENDERQUALITY_QUALITY = "Quality",
+		RENDERQUALITY_PERFORMANCE = "Performance",
         TEXTURESTREAMING = "Texture Streaming:",
         THREADEDRENDER = "Threaded Render:",
 		SCREEN_FLASH_INTENSITY = "Screen Flashes:",
@@ -11126,11 +11178,23 @@ STRINGS.UI =
 		PS4_SAVES = "Use PlayStation®4 system saved data",
 		BUGREPORT = "Submit a Bug Report",
         DYNAMICCONTENT_ENABLE = "Re-enable Dynamic Content",
+        GAMESHARE_DELETE_GUEST_DATA = "Delete GameShare Data",
+        GAMESHARE_DELETE_GUEST_DATA_TITLE = "Delete GameShare Data",
+        GAMESHARE_DELETE_GUEST_DATA_BODY = "All GameShare guests share one set of saved progress on this console. Deleting it clears that progress so the next guest starts fresh.",
+        GAMESHARE_DELETE_GUEST_DATA_CONFIRM = "Delete",
+        GAMESHARE_DELETE_GUEST_DATA_DONE_BODY = "GameShare data has been deleted.",
+        GAMESHARE_DELETE_GUEST_DATA_FAILED_BODY = "GameShare data could not be deleted. Please try again.",
+        GAMESHARE_APPLY_CHANGE_TITLE = "GameShare Active",
+        GAMESHARE_APPLY_CHANGE_BODY = "Applying this change will end your GameShare session. Do you want to continue?",
         OFFLINE_MODE_TITLE = "Offline Mode",
         OFFLINE_MODE_BODY = "Your selection is not available in offline mode. Please log in and try again.",
         KLEI_ID_PREFIX = "Klei ID",
         VERSION = "Version",
 		COMMANDWHEEL = "Social Menu Movement:",
+		PREFER_INGAME_KEYBOARD_CONSOLE = "Prefer In-Game Keyboard:",
+		PREFER_INGAME_KEYBOARD_EVERYWHERE = "Everywhere",
+		PREFER_INGAME_KEYBOARD_SPLITSCREEN = "SplitScreen",
+		PREFER_INGAME_KEYBOARD_NEVER = "Never",
 
 		INTRO_MOVIE = "Intro Movie",
 		CREDITS = "Credits",
@@ -11149,6 +11213,26 @@ STRINGS.UI =
         CONTROLLER_LAYOUT = "Controller Layout:",
         XB1_CONTROLLER_LAYOUT = "Gamepad Layout:",
         CONTROLLER_CUSTOM = "Custom",
+        LAYOUT_VIEW_MOUSE = "Mouse Controls",
+        LAYOUT_VIEW_GAMEPAD = "Controller Controls",
+        MOUSE_CONTROLS = "Mouse Controls:",
+        MOUSE_CONTROLS_AUTO = "Auto",
+        MOUSE_CONTROLS_ALWAYS = "Always",
+        MOUSE_CONTROLS_NEVER = "Never",
+        MOUSE_SWITCH_DELAY = "Mouse/Controller Delay:",
+        MOUSE_SWITCH_DELAY_NONE = "None",
+        MOUSE_SWITCH_DELAY_MS = "%d ms",
+        MOUSE_SWAP_STICKS = "Stick Roles:",
+        MOUSE_SWAP_STICKS_SWAPPED = "Swapped",
+        MOUSE_AUTO_SWAP_BUTTONS = "Auto Swap Mouse Buttons:",
+        MOUSE_PRIMARY_CLICK = "Primary Click",
+        MOUSE_SECONDARY_CLICK = "Secondary Click",
+        MOUSE_CAMERA_STICK = "Rotate Camera / Zoom",
+        ALTER_BINDINGS = "Customize",
+        MOUSE_PREVIEW_TITLE = "Joy-Con 2 Mouse Preview",
+        MOUSE_CUSTOMIZE_TITLE = "Joy-Con 2 Mouse Customization",
+        MOUSE_CUSTOMIZE_DISABLED = "To enable customization set the Mouse Controls setting to Auto or Always in the Controller section.",
+        MOUSE_SHOULDER_PAIRED = "This action's button swaps controller based on which Joy-Con 2 is being used as the mouse.",
         RESET_LAYOUT = "Default All",
         RESET_LAYOUT_BODY = "Do you want to reset all controls to their default values?\n\nYou will lose any changes you've made.\n",
         CHANGE_BINDING = "Change Binding",
@@ -11214,6 +11298,7 @@ STRINGS.UI =
             CRASHREPORTS = "After a crash, offer to send a crash dump and the log to Klei so we can fix it. Turn this off and you will never be asked.",
             LOADING_TIPS = "Learn more about the lore and the gameplay of Don't Starve while your world loads.",
 			TARGETLOCKING = "Focus on one target at a time.",
+			RENDERQUALITY = "Performance lowers the world's render resolution when the GPU is under load to keep the framerate smooth (the interface stays sharp); Quality always renders at full resolution.",
 			PROMOTIONS = "Display store promotions in the main menus.",
             AXISALIGNEDPLACEMENT = "Structures and other deployables will automatically lock to a grid for making buildings look structured.",
             AXISALIGNEDPLACEMENTINTERVALS = "This sets how big the grid is between each, measured in common units such as Wall width or Tile width.",
@@ -11246,19 +11331,27 @@ STRINGS.UI =
             CONSOLEAUTOPAUSE = "Allows the server to auto-pause while the console screen is open.",
             DEFAULTCLOUDSAVES = "Chooses whether new saves will be stored in the cloud or not by default.",
 			COMMANDWHEEL = "Allows you to control your player movement and the Social Menu independently.",
+            PREFER_INGAME_KEYBOARD_CONSOLE = "Choose when to use the In-Game Keyboard.",
+            PREFER_INGAME_KEYBOARD_CONSOLE_OUNCE = "Choose when to use the In-Game Keyboard. During GameShare, the host may not use the In-Game Keyboard and the guest may use the In-Game Keyboard, regardless of this setting.",
             POIDISPLAY = "Hide all the Point of Interest Icons.",
 
             -- controls
             CONTROLLER_LAYOUT = "Use the default controls or customize them to your liking.",
             CONTROL_SCHEME_CAM_AND_INV = "Choose between control schemes for the camera, inventory, and aiming.",
+            MOUSE_CONTROLS = "When a Joy-Con 2 acts as a mouse. Auto follows the Joy-Con 2 on and off the surface, Always keeps mouse controls on while a Joy-Con 2 mouse is connected, and Never keeps the Joy-Con 2 controllers in regular controller mode.",
+            MOUSE_SWITCH_DELAY = "How long a Joy-Con 2 may be lifted off the surface before Auto switches back from mouse controls to the controller. A longer delay lets you pick the mouse up and reposition it without the controls changing. Only used by the Auto setting.",
+            MOUSE_SWAP_STICKS = "Swap which Joy-Con 2 stick walks your character and which controls the camera.",
+            MOUSE_AUTO_SWAP_BUTTONS = "Move your buttons to the matching ones on the other Joy-Con 2 when you hold the Joy-Con 2 (L) as your mouse.",
 
             CONTROLS_EDITOR =
             {
                 -- These are used in the Console version of the controls settings and thus only cover the controls available there
                 [57] = "Perform the default action on the current target.", --CONTROL_CONTROLLER_ACTION
                 [56] = "Attack the current target.", -- CONTROL_CONTROLLER_ATTACK
+                [2] = "Attack whatever you are pointing at.", -- CONTROL_ATTACK
                 [58] = "Perform an alternate action on the current target (when applicable).", -- CONTROL_CONTROLLER_ALTACTION
                 [3] = "Inspect the current target.", -- CONTROL_INSPECT
+                [39] = "Hold, then attack or click to force an attack, including on targets you wouldn't normally attack.", -- CONTROL_FORCE_ATTACK
                 [88] = "Lock on to the current target.", -- CONTROL_TARGET_LOCK
                 [89] = "Lock on to the next available target.", -- CONTROL_TARGET_CYCLE
                 [46] = "Open and Close the crafting menu.", -- CONTROL_OPEN_CRAFTING
@@ -11278,6 +11371,8 @@ STRINGS.UI =
                 [12] = "Rotate the camera to the right.", -- CONTROL_ROTATE_RIGHT
                 [9] = "Move the camera closer to your character.", -- CONTROL_ZOOM_IN
                 [10] = "Move the camera farther from your character.", -- CONTROL_ZOOM_OUT
+                [100] = "While placing a structure, hold to turn grid snapping on if it is off, or off if it is on.", -- CONTROL_AXISALIGNEDPLACEMENT_TOGGLEMOD
+                [101] = "While placing a structure, cycle how finely placement snaps to the grid.", -- CONTROL_AXISALIGNEDPLACEMENT_CYCLEGRID
             },
         },
     },
@@ -11517,6 +11612,10 @@ STRINGS.UI =
         DECLINE_CONFIRMATION_TITLE = "Decline the EULA?",
         DECLINE_CONFIRMATION_BODY = "You will not be able to log into a Klei account or play online. Are you sure?",
 		AGREEMENT_UPDATED = "The EULA has been updated and needs your review.",
+        PLAYER_2_REQUIRED_TITLE = "Agreement Required",
+        PLAYER_2_REQUIRED_BODY = "Player 2 must accept the End User License Agreement to play online.",
+        PLAYER_2_REVIEW = "Review",
+        PLAYER_2_NOT_NOW = "Not Now",
     },
 
     NETWORKDISCONNECT =
@@ -12655,6 +12754,7 @@ STRINGS.UI =
         CONTINUE = "Continue",
         CHANGE_SORT = "Change Sort",
         LAN = "LAN",
+        LOCAL_WIRELESS = "Local Wireless",
         INTENTION_FILTER = "Playstyle:",
         INTENTION_TITLE = "What's your playstyle?",
         INTENTION_BUTTON = "Choose Playstyle",
@@ -12763,6 +12863,8 @@ STRINGS.UI =
             PUBLIC = "Public",
             FRIENDS = "Friends Only",
             LOCAL = "Local Only",
+            LOCAL_LAN = "LAN",
+            LOCAL_WIRELESS = "Local Wireless",
             CLAN = "Steam Group",
         },
         INTENTION_LABEL = "Server Playstyle:",
@@ -12816,7 +12918,7 @@ STRINGS.UI =
         OFFLINEMODEBODYRESUME_CANSKIN = "You are resuming an offline world. Only users on your Local Area Network will be able to join this world.",
         CHANGE_MODE_TITLE = "Change World Mode",
         CHANGE_MODE_TO_ONLINE = "This world was last played offline. Do you want to change it to an online world?",
-        CHANGE_MODE_TO_OFFLINE = "This world was last played online. Do you want to change it to an offline world? Only players on your local network will be able to join. Your skins and characters still work but gifts will be unavailable.",
+        CHANGE_MODE_TO_OFFLINE = "This world was last played online. Do you want to change it to an offline world? Only players on your local network will be able to join.",
         SIGNIN_REQUIRED_TITLE = "Login Required",
         SIGNIN_REQUIRED_BODY = "You must be logged in to play worlds in online mode. Logging in takes you back to the title screen.",
         FULLSLOTSTITLE = "No Slots Available",
@@ -14377,6 +14479,8 @@ STRINGS.UI =
         FILTER_SALE = "Sales",
 
         EMPTY_AFTER_FILTER = "There are currently no chests for sale that match your filter criteria.",
+        STORE_UNAVAILABLE = "The store is currently unavailable. Please try again later.",
+        STORE_EMPTY = "There are no chests available in the store right now.",
 
         UNOWNED_CHARACTER_BODY = "You do not currently own {character}.\nThis chest contains skins for {character}, which will be unusable without owning them.",
         VIEW_REQUIRED = "View {character} Chests",
@@ -15102,6 +15206,7 @@ STRINGS.UI =
         YES = "Yes",
         NO = "No",
         CONTROL_SELECT = " -- Select new input -- ",
+        CONTROL_SELECT_NEEDS_MOUSE = "Please use mouse mode to bind.",
         DEFAULT_CONTROL_TEXT = "Default: %s",
         CHANGEBIND = "Change Bind",
         UNBIND = "Unbind Action",
@@ -15127,8 +15232,8 @@ STRINGS.UI =
             [10] = "Switch Controller",
             [11] = "Steam Deck",
             [12] = "DualSense™ wireless controller",
-            [13] = "Joy-Con™ (L)",
-            [14] = "Joy-Con™ (R)",
+            [13] = "Joy-Con (L)",
+            [14] = "Joy-Con (R)",
         },
 
         INPUTS =
@@ -16172,7 +16277,7 @@ STRINGS.UI =
     {
         INVITATION = "Let's play Don't Starve Together.... together!",
         SESSION_NOT_FOUND_TITLE = "Session Not Found",
-        SESSION_NOT_FOUND_BODY = "The session you are trying to join is no longer available",
+        SESSION_NOT_FOUND_BODY = "The session you are trying to join is no longer available.",
         PLAY_TOGETHER_TITLE = "Play Together",
         PLAY_TOGETHER_BODY = "You can join a server or host your own. Invitations will be sent to the rest of your party once you are in the game.",
     },
@@ -16220,6 +16325,7 @@ STRINGS.UI =
         MEMBERSHIP_REQUIRED_TITLE = "Membership Required",
         OFFLINE_WARNING = "Online play requires an active\n%s membership\nDo you want to play offline?",
         MEMBERSHIP_REQUIRED_BODY = "Online play requires an active\n%s membership.\n\nIf you do not wish to play Online, please choose an offline mode from the Connection setting.",
+        INVITE_REQUIRED_BODY = "Joining a friend's game requires an active\n%s membership.",
         UPSELL_TEXT = "Online play requires an active\n%s membership\n Do you want to become a member?",
         SUBSCRIBE = "Subscribe",
         CANCEL = "Cancel",

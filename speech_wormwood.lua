@@ -5534,6 +5534,7 @@ return{
         RECORD_WORKTOBEDONE = "Busy busy", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Spooky spooky",
         RECORD_BALATRO = "Happy game song",
+        RECORD_ADVENT = "Happy time!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Singing floor",
 

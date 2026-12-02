@@ -5572,6 +5572,7 @@ return{
         RECORD_WORKTOBEDONE = "It's no Midnight Broadcast, but it's still pretty good.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Instant classic!",
         RECORD_BALATRO = "That's right, Woby! It's a real doozy!",
+        RECORD_ADVENT = "Now it really feels like Winter's Feast!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Wanna solve a puzzle, Woby?",
 

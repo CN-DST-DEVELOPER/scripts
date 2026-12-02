@@ -1,7 +1,3 @@
-local assets =
-{
-}
-
 local function glowfn()
     local inst = CreateEntity()
 
@@ -21,9 +17,15 @@ local function glowfn()
 
     inst.persists = false
 
+    if not TheWorld.ismastersim then
+        return inst
+    end
+
+    inst.AnimState:SetFrame(math.random(inst.AnimState:GetCurrentAnimationNumFrames()) - 1)
+
     return inst
 end
 
 --------------------------------------------------------------------------
 
-return Prefab("rabbithouse_yule_glow_fx", glowfn, assets)
+return Prefab("rabbithouse_yule_glow_fx", glowfn)

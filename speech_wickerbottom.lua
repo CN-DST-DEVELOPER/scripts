@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "I can't imagine where one would find a record press out here.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Tsk. This type of music inspires all manner of mischief.",
         RECORD_BALATRO = "The music was better back in my day... but let's hear it again.",
+        RECORD_ADVENT = "An appropriately seasonal choice.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "There must be a manual somewhere.",
 

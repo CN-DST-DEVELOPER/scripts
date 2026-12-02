@@ -313,8 +313,8 @@ decor_flowervase_clear_fn = function(inst)
 end
 decor_lamp_init_fn = function(inst, build_name) basic_init_fn(inst, build_name, "decor_lamp") end
 decor_lamp_clear_fn = function(inst) basic_clear_fn(inst, "decor_lamp") end
-phonograph_init_fn = function(inst, build_name) basic_init_fn(inst, build_name, "phonograph") end
-phonograph_clear_fn = function(inst) basic_clear_fn(inst, "phonograph") end
+phonograph_init_fn = function(inst, build_name) basic_init_fn(inst, build_name, "decor_phonograph") end
+phonograph_clear_fn = function(inst) basic_clear_fn(inst, "decor_phonograph") end
 decor_pictureframe_init_fn = function(inst, build_name)
 	basic_init_fn(inst, build_name, "decor_pictureframe")
 	if not TheWorld.ismastersim then
@@ -1076,6 +1076,28 @@ end
 lucy_clear_fn = function(inst)
     basic_clear_fn(inst, "Lucy_axe")
     RemoveSkinSounds(inst)
+end
+brush_init_fn = function(inst, build_name)
+    basic_init_fn(inst, build_name, "beefalobrush")
+end
+brush_clear_fn = function(inst)
+    basic_clear_fn(inst, "beefalobrush")
+end
+cartographydesk_init_fn = function(inst, build_name)
+    basic_init_fn(inst, build_name, "cartography_desk")
+    if inst.components.placer == nil and not inst:HasTag("burnt") then
+        local skin_fx = SKIN_FX_PREFAB[build_name]
+        if skin_fx ~= nil then
+            if skin_fx[1] ~= nil then
+                inst.glow_fx = SpawnPrefab(skin_fx[1])
+                inst.glow_fx.entity:SetParent(inst.entity)
+                inst.glow_fx.AnimState:OverrideItemSkinSymbol("glow", build_name, "glow", inst.GUID, "cartography_desk")
+            end
+        end
+    end
+end
+cartographydesk_clear_fn = function(inst)
+    basic_clear_fn(inst, "cartography_desk")
 end
 
 townportal_init_fn = function(inst, build_name)
@@ -2014,6 +2036,22 @@ saddle_basic_clear_fn = function(inst)
     basic_clear_fn(inst, "saddle_basic" )
     inst.components.saddler:SetSwaps("saddle_basic", "swap_saddle")
 end
+saddle_race_init_fn = function(inst, build_name)
+    basic_init_fn(inst, build_name, "saddle_race")
+    inst.components.saddler:SetSwaps(build_name, "swap_saddle", inst.GUID)
+end
+saddle_race_clear_fn = function(inst)
+    basic_clear_fn(inst, "saddle_race")
+    inst.components.saddler:SetSwaps("saddle_race", "swap_saddle")
+end
+saddle_war_init_fn = function(inst, build_name)
+    basic_init_fn(inst, build_name, "saddle_war")
+    inst.components.saddler:SetSwaps(build_name, "swap_saddle", inst.GUID)
+end
+saddle_war_clear_fn = function(inst)
+    basic_clear_fn(inst, "saddle_war")
+    inst.components.saddler:SetSwaps("saddle_war", "swap_saddle")
+end
 
 
 --------------------------------------------------------------------------
@@ -2383,14 +2421,28 @@ function campfire_init_fn(inst, build_name, fxoffset)
     end
 
     inst.AnimState:SetSkin(build_name, "campfire")
-    if inst.components.burnable.fxchildren[1] ~= nil then
-        inst.components.burnable.fxchildren[1].Transform:SetPosition(fxoffset.x, fxoffset.y, fxoffset.z)
+    local firefxdata = inst.components.burnable.fxdata[1]
+    if firefxdata then
+        if fxoffset then
+            firefxdata.x = fxoffset.x
+            firefxdata.y = fxoffset.y
+            firefxdata.z = fxoffset.z
+        else
+            firefxdata.x = 0
+            firefxdata.y = 0
+            firefxdata.z = 0
+        end
+        inst.components.burnable:FixFX()
     end
 end
 function campfire_clear_fn(inst)
     inst.AnimState:SetBuild("campfire")
-    if inst.components.burnable.fxchildren[1] ~= nil then
-        inst.components.burnable.fxchildren[1].Transform:SetPosition(0, 0, 0)
+    local firefxdata = inst.components.burnable.fxdata[1]
+    if firefxdata then
+        firefxdata.x = 0
+        firefxdata.y = 0
+        firefxdata.z = 0
+        inst.components.burnable:FixFX()
     end
 end
 

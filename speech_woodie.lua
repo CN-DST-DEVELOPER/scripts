@@ -5531,6 +5531,7 @@ return{
         RECORD_WORKTOBEDONE = "You can really swing an axe to this.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "You can really... swing an axe to this.",
         RECORD_BALATRO = "It's a good little number.",
+        RECORD_ADVENT = "Makes me wanna find a big pine to chop down!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "That's one fancy floor, eh?",
 

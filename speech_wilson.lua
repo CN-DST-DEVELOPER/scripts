@@ -5540,6 +5540,7 @@ return {
         RECORD_WORKTOBEDONE = "One of their more experimental tracks.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Spooktacular!",
         RECORD_BALATRO = "Irresistible! It's like it touches my mind!",
+        RECORD_ADVENT = "It's like drinking hot cocoa by the fire, in song form.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "It's like they made it puzzling on purpose.",
 

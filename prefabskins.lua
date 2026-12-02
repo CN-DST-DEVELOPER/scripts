@@ -136,6 +136,7 @@ PREFAB_SKINS = {
 	},
 	armorwood =
 	{
+		"armor_wood_advent",
 		"armor_wood_fangedcollar",
 		"armor_wood_haramaki",
 		"armor_wood_lamellar",
@@ -159,6 +160,7 @@ PREFAB_SKINS = {
 	},
 	backpack =
 	{
+		"backpack_advent",
 		"backpack_babybeef",
 		"backpack_basic_blue_catcoon",
 		"backpack_basic_green_olive",
@@ -372,9 +374,14 @@ PREFAB_SKINS = {
 	},
 	boomerang =
 	{
+		"boomerang_advent",
 		"boomerang_bananarang",
 		"boomerang_bandedwood",
 		"boomerang_tiger",
+	},
+	brush =
+	{
+		"brush_advent",
 	},
 	bugnet =
 	{
@@ -410,6 +417,7 @@ PREFAB_SKINS = {
 	},
 	campfire =
 	{
+		"campfire_advent",
 		"campfire_cabin",
 	},
 	cane =
@@ -422,8 +430,13 @@ PREFAB_SKINS = {
 		"cane_sharp",
 		"cane_victorian",
 	},
+	cartographydesk =
+	{
+		"cartographydesk_advent",
+	},
 	catcoonhat =
 	{
+		"catcoonhat_advent",
 		"catcoonhat_clown",
 		"catcoonhat_trapper_rooster",
 		"catcoonhat_trapperup_rooster",
@@ -722,6 +735,7 @@ PREFAB_SKINS = {
 	},
 	endtable =
 	{
+		"endtable_advent",
 		"endtable_carpet",
 		"endtable_cawnival",
 		"endtable_cawnival_alt",
@@ -827,6 +841,7 @@ PREFAB_SKINS = {
 	},
 	firepit =
 	{
+		"firepit_advent",
 		"firepit_baker",
 		"firepit_chess",
 		"firepit_fanged",
@@ -918,25 +933,30 @@ PREFAB_SKINS = {
 	},
 	golden_farm_hoe =
 	{
+		"golden_farmhoe_advent",
 		"golden_farmhoe_garden",
 		"golden_farmhoe_invisible",
 	},
 	goldenaxe =
 	{
+		"goldenaxe_advent",
 		"goldenaxe_invisible",
 		"goldenaxe_northern",
 	},
 	goldenpickaxe =
 	{
+		"goldenpickaxe_advent",
 		"goldenpickaxe_invisible",
 		"goldenpickaxe_northern",
 	},
 	goldenpitchfork =
 	{
+		"goldenpitchfork_advent",
 		"goldenpitchfork_invisible",
 	},
 	goldenshovel =
 	{
+		"goldenshovel_advent",
 		"goldenshovel_invisible",
 		"goldenshovel_northern",
 	},
@@ -1076,6 +1096,7 @@ PREFAB_SKINS = {
 	},
 	icebox =
 	{
+		"icebox_advent",
 		"icebox_coffin",
 		"icebox_crystal",
 		"icebox_kitchen",
@@ -1271,6 +1292,7 @@ PREFAB_SKINS = {
 	},
 	minisign =
 	{
+		"minisign_advent",
 		"minisign_cawnival",
 		"minisign_fantasy",
 		"minisign_ornate",
@@ -1280,6 +1302,7 @@ PREFAB_SKINS = {
 	},
 	minisign_drawn =
 	{
+		"minisign_advent_drawn",
 		"minisign_cawnival_drawn",
 		"minisign_fantasy_drawn",
 		"minisign_ornate_drawn",
@@ -1289,6 +1312,7 @@ PREFAB_SKINS = {
 	},
 	minisign_item =
 	{
+		"minisign_advent_item",
 		"minisign_cawnival_item",
 		"minisign_fantasy_item",
 		"minisign_ornate_item",
@@ -1415,6 +1439,7 @@ PREFAB_SKINS = {
 	},
 	phonograph =
 	{
+		"decor_phonograph_advent",
 		"decor_phonograph_cawnival",
 		"decor_phonograph_fantasy",
 		"decor_phonograph_hallowed",
@@ -1440,6 +1465,7 @@ PREFAB_SKINS = {
 	},
 	pighouse =
 	{
+		"pighouse_advent",
 		"pighouse_cabin",
 		"pighouse_gothic",
 		"pighouse_hallowed",
@@ -1495,6 +1521,9 @@ PREFAB_SKINS = {
 	},
 	pottedfern =
 	{
+		"pottedfern_advent",
+		"pottedfern_advent2",
+		"pottedfern_advent3",
 		"pottedfern_cotl",
 		"pottedfern_cotl2",
 		"pottedfern_cotl3",
@@ -1551,6 +1580,7 @@ PREFAB_SKINS = {
 	},
 	record =
 	{
+		"record_advent",
 		"record_creepyforest",
 		"record_drstyle",
 		"record_efs",
@@ -1663,6 +1693,14 @@ PREFAB_SKINS = {
 		"saddle_basic_western",
 		"saddle_basic_yotb",
 		"saddle_basic_yotbalt",
+	},
+	saddle_race =
+	{
+		"saddle_race_advent",
+	},
+	saddle_war =
+	{
+		"saddle_war_advent",
 	},
 	saltbox =
 	{
@@ -1805,6 +1843,7 @@ PREFAB_SKINS = {
 	},
 	stagehand =
 	{
+		"stagehand_advent",
 		"stagehand_carpet",
 		"stagehand_cawnival",
 		"stagehand_cawnival_alt",
@@ -1939,6 +1978,7 @@ PREFAB_SKINS = {
 	},
 	torch =
 	{
+		"torch_advent",
 		"torch_barber",
 		"torch_carrat",
 		"torch_carrat_alt",
@@ -2138,6 +2178,7 @@ PREFAB_SKINS = {
 	},
 	walrushat =
 	{
+		"walrushat_advent",
 		"walrushat_blue",
 		"walrushat_cawnival",
 		"walrushat_ceremonial",
@@ -2641,6 +2682,7 @@ PREFAB_SKINS = {
 	},
 	winterhat =
 	{
+		"winterhat_advent",
 		"winterhat_bearger",
 		"winterhat_black_davys",
 		"winterhat_fancy_puppy",

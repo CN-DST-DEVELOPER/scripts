@@ -18546,6 +18546,11 @@ msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.RECORD"
 msgid "Drat, I just got that song out of my head!"
 msgstr "該死，我剛把那首歌從腦袋裡趕走！"
 
+#. STRINGS.CHARACTERS.GENERIC.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.RECORD_ADVENT"
+msgid "It's like drinking hot cocoa by the fire, in song form."
+msgstr "這種聽歌的感覺就像是在爐火邊喝熱可可。"
+
 #. STRINGS.CHARACTERS.GENERIC.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.GENERIC.DESCRIBE.RECORD_BALATRO"
 msgid "Irresistible! It's like it touches my mind!"
@@ -37961,6 +37966,11 @@ msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD"
 msgid "I could listen to this forever!"
 msgstr "我可以一直聽下去！"
 
+#. STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_ADVENT"
+msgid "Now it really feels like Winter's Feast!"
+msgstr "現在真有冬季盛宴的感覺了！"
+
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_BALATRO"
 msgid "That's right, Woby! It's a real doozy!"
@@ -57201,6 +57211,11 @@ msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.RECORD"
 msgid "Is this that newfangled ragtime music the youth are raving about?"
 msgstr "這是年輕一輩讚不絕口的最新潮的拉格泰姆音樂嗎？"
 
+#. STRINGS.CHARACTERS.WANDA.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.RECORD_ADVENT"
+msgid "Is it Winter's Feast again, already?"
+msgstr "這麼快又到冬季盛宴了？"
+
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.RECORD_BALATRO"
 msgid "I've heard it before and I'll hear it again."
@@ -75525,6 +75540,11 @@ msgstr "如果我有須後水就好了。"
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD"
 msgid "Now where have I heard that before?"
 msgstr "我以前在哪聽過呢？"
+
+#. STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_ADVENT"
+msgid "Oh Maman... I'm sorry I can't spend the holiday with you."
+msgstr "噢，媽媽……對不起，我今年陪不了你過節了。"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_BALATRO"
@@ -94575,6 +94595,11 @@ msgstr "小刀片，但也算是把刀。"
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RECORD"
 msgid "T'would be a kindness to keep it from reaching the ears of my ally."
 msgstr "行善舉，別讓它傳到我盟友的耳朵裡。"
+
+#. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RECORD_ADVENT"
+msgid "One cannot celebrate without rousing music!"
+msgstr "慶典豈能沒有激昂的樂章！"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RECORD_BALATRO"
@@ -113701,6 +113726,11 @@ msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD"
 msgid "Destroy it!"
 msgstr "毀了它！"
 
+#. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_ADVENT"
+msgid "Bah. Sentimental nonsense."
+msgstr "哼。多愁善感的胡扯。"
+
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_BALATRO"
 msgid "The jovial sound invades my mind. Keep it off."
@@ -132755,6 +132785,11 @@ msgstr "我曾經看到過我父親用這個東西。"
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD"
 msgid "It's a real earworm!"
 msgstr "真是一條耳朵蟲啊！"
+
+#. STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_ADVENT"
+msgid "Winter's Feast is finally here!"
+msgstr "冬季盛宴總算開飯啦！"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_BALATRO"
@@ -151840,6 +151875,11 @@ msgstr "僅用於剃毛。"
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD"
 msgid "I wondered if I'd ever hear that song again."
 msgstr "不知是否還會再聽到那首歌。"
+
+#. STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_ADVENT"
+msgid "My heart... feels so warm... perhaps I'm ill?"
+msgstr "我的心……竟然好温暖……我病了嗎？"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_BALATRO"
@@ -170931,6 +170971,11 @@ msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD"
 msgid "I could see it getting a tad repetitive."
 msgstr "我可以聽出它變得有點重複。"
 
+#. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_ADVENT"
+msgid "An appropriately seasonal choice."
+msgstr "很應景的選擇。"
+
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_BALATRO"
 msgid "The music was better back in my day... but let's hear it again."
@@ -189980,6 +190025,11 @@ msgstr "那是為了什麼？"
 msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.RECORD"
 msgid "Hey Max, it's your favorite!"
 msgstr "嘿，麥斯，它是你的最愛！"
+
+#. STRINGS.CHARACTERS.WILLOW.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.RECORD_ADVENT"
+msgid "The holidays aren't so bad around here."
+msgstr "在這兒過節好像也沒那麼糟。"
 
 #. STRINGS.CHARACTERS.WILLOW.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WILLOW.DESCRIBE.RECORD_BALATRO"
@@ -209116,6 +209166,11 @@ msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.RECORD"
 msgid "Just plain unsettlin'."
 msgstr "只是純粹的不安。"
 
+#. STRINGS.CHARACTERS.WINONA.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.RECORD_ADVENT"
+msgid "Happy Winter's Feast, Charlie..."
+msgstr "冬季盛宴快樂，查理……"
+
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.RECORD_BALATRO"
 msgid "That's just plain fun!"
@@ -228206,6 +228261,11 @@ msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RECORD"
 msgid "This give Wolfgang bad feelings."
 msgstr "它給了沃爾夫岡不好的感覺。"
 
+#. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RECORD_ADVENT"
+msgid "Is giving Wolfgang the happy feelings."
+msgstr "讓沃爾夫岡有開心的感覺。"
+
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RECORD_BALATRO"
 msgid "Song make Wolfgang shoulders bounce."
@@ -247235,6 +247295,11 @@ msgstr "真正的伐木工永遠不會剃鬍子。"
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.RECORD"
 msgid "Classic."
 msgstr "經典。"
+
+#. STRINGS.CHARACTERS.WOODIE.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.RECORD_ADVENT"
+msgid "Makes me wanna find a big pine to chop down!"
+msgstr "讓我想找棵大松樹砍倒！"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.RECORD_BALATRO"
@@ -266310,6 +266375,11 @@ msgstr "很鋒利"
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.RECORD"
 msgid "Forever song"
 msgstr "永遠的歌"
+
+#. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.RECORD_ADVENT"
+msgid "Happy time!"
+msgstr "開心時間！"
 
 #. STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.RECORD_BALATRO"
@@ -285516,6 +285586,11 @@ msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.RECORD"
 msgid "Encore!"
 msgstr "安可！"
 
+#. STRINGS.CHARACTERS.WORTOX.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.RECORD_ADVENT"
+msgid "It fills my ears with holiday cheer!"
+msgstr "節慶歌曲耳邊飄，聽得我直樂陶陶！"
+
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.RECORD_BALATRO"
 msgid "A game is always good for the soul!"
@@ -304686,6 +304761,11 @@ msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD"
 msgid "Again."
 msgstr "再來。"
 
+#. STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_ADVENT"
+msgid "It present time now?"
+msgstr "現在是禮物時間了？"
+
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_BALATRO"
 msgid "Again!"
@@ -323855,6 +323935,11 @@ msgstr "脫毛！"
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD"
 msgid "I FEEL NOTHING"
 msgstr ""
+
+#. STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_ADVENT
+msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_ADVENT"
+msgid "YOUR PATHETIC ATTEMPTS TO INFECT ME WITH HOLIDAY CHEER WILL NOT SUCCEED"
+msgstr "你們想用節日歡愉感染我的卑劣伎倆是不會得逞的"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_BALATRO"
@@ -348501,6 +348586,11 @@ msgctxt "STRINGS.NAMES.RECORD"
 msgid "Record"
 msgstr "唱片"
 
+#. STRINGS.NAMES.RECORD_ADVENT
+msgctxt "STRINGS.NAMES.RECORD_ADVENT"
+msgid "Winter's Feast"
+msgstr "冬季盛宴"
+
 #. STRINGS.NAMES.RECORD_CREEPYFOREST
 msgctxt "STRINGS.NAMES.RECORD_CREEPYFOREST"
 msgid "Creepy Forest"
@@ -370336,6 +370426,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.armor_voidcloth_spooky"
 msgid "An evil piece loved down to the evil threads."
 msgstr "儘管邪裏邪氣，但是每根邪惡的線都讓人愛不釋手。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.armor_wood_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.armor_wood_advent"
+msgid "Protection from grievous bodily harm is the best gift of all!"
+msgstr "免受嚴重的身體傷害本身就是最好的禮物！"
+
 #. STRINGS.SKIN_DESCRIPTIONS.armor_wood_fangedcollar
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.armor_wood_fangedcollar"
 msgid "The fangs are purely decorative. They're not even real!"
@@ -370405,6 +370500,11 @@ msgstr "砍樹從未如此浪漫。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.axe_victorian"
 msgid "An elegantly engraved silver axe."
 msgstr "一把雕工精美的銀斧頭。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.backpack_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.backpack_advent"
+msgid "A merry pack to carry."
+msgstr "背在肩上，歡樂隨身。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.backpack_babybeef
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.backpack_babybeef"
@@ -373906,6 +374006,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.bookstation_house"
 msgid "Plenty of rooms for your books."
 msgstr "為你的藏書提供充足空間。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.boomerang_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_advent"
+msgid "It's flung where you can see."
+msgstr "就扔在你一抬頭就能看見的地方。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.boomerang_bananarang
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_bananarang"
 msgid "An appealing weapon to those who'd rather not part with their snacks."
@@ -373920,6 +374025,11 @@ msgstr "致命與玩味的完美結合。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_tiger"
 msgid "Grab this tiger boomerang by the tail."
 msgstr "抓住這只老虎迴旋鏢的尾巴。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.brush_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.brush_advent"
+msgid "Keep your fuzzy friend feeling their festive best."
+msgstr "讓你毛茸茸的朋友保持最佳的節日狀態。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.bugnet_frog
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.bugnet_frog"
@@ -374031,6 +374141,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.bushhat_swamp"
 msgid "Mushy unappealing berries create the perfect, overlooked disguise."
 msgstr "軟爛難看的漿果正是完美的迷彩。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.campfire_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.campfire_advent"
+msgid "Complete with peppermint bark kindling."
+msgstr "連引火柴都是薄荷樹皮糖做的。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.campfire_cabin
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.campfire_cabin"
 msgid "Wilderness survival starts with a well-built fire."
@@ -374070,6 +374185,16 @@ msgstr "讓他們恐懼你吧。理當如此。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.cane_victorian"
 msgid "A cane to accompany you on your afternoon stroll."
 msgstr "一根拐杖，伴你午後漫步。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.cartographydesk_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.cartographydesk_advent"
+msgid "Get wrapped up in mapping out holiday plans."
+msgstr "全身心投入，規劃你的節日藍圖。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.catcoonhat_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.catcoonhat_advent"
+msgid "Give your head that warm and fuzzy holiday feeling."
+msgstr "從頭開始感受毛茸茸、暖烘烘的節日氣氛。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.catcoonhat_clown
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.catcoonhat_clown"
@@ -374360,6 +374485,11 @@ msgstr "這燈光一打，哪怕是浣貓也會聞起來像玫瑰。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.decor_lamp_western"
 msgid "Enjoy good company and conversation in the warm glow of this lamp."
 msgstr "在這盞燈的溫暖光芒下享受良好的陪伴和交談。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.decor_phonograph_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.decor_phonograph_advent"
+msgid "Winter's Feast never sounded so sweet."
+msgstr "冬季盛宴的音樂從未如此甜美。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.decor_phonograph_cawnival
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.decor_phonograph_cawnival"
@@ -375105,6 +375235,11 @@ msgstr "戴著帽子時輸入/tiphat可以做出脫帽禮表情。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.emote_yawn"
 msgid "Type /yawn to let everyone know you're ready for an adorable nap!"
 msgstr "輸入 /yawn 來讓大家知道你準備美美地小憩一會了！"
+
+#. STRINGS.SKIN_DESCRIPTIONS.endtable_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.endtable_advent"
+msgid "This table is the centerpiece of any Winter's Feast party."
+msgstr "不管哪場冬季盛宴派對，這張茶几都是焦點。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.endtable_carpet
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.endtable_carpet"
@@ -376366,6 +376501,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.fencegate_victorianbronze_item"
 msgid "n/a"
 msgstr "n/a"
 
+#. STRINGS.SKIN_DESCRIPTIONS.firepit_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.firepit_advent"
+msgid "A hearthwarming holiday tradition."
+msgstr "佳節圍爐，暖心如故。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.firepit_baker
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.firepit_baker"
 msgid "The comforting warmth of the fire makes you feel right at home."
@@ -376651,6 +376791,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.goggleshat_fedora"
 msgid "The best thing about being a detective is looking the part!"
 msgstr "作為一名偵探最棒的事情就是擁有偵探的外觀！"
 
+#. STRINGS.SKIN_DESCRIPTIONS.golden_farmhoe_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.golden_farmhoe_advent"
+msgid "Fancy and festive!"
+msgstr "華麗麗，喜洋洋！"
+
 #. STRINGS.SKIN_DESCRIPTIONS.golden_farmhoe_garden
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.golden_farmhoe_garden"
 msgid "It would be a shame to get dirt on this beautifully crafted garden hoe."
@@ -376660,6 +376805,11 @@ msgstr "如果讓這把做工精美的園藝鋤沾上泥土，那就太可惜了
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.golden_farmhoe_invisible"
 msgid "Convey an incredibly convincing impression of an expensive garden hoe."
 msgstr "惟妙惟肖地模仿了昂貴的園藝鋤。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.goldenaxe_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenaxe_advent"
+msgid "Fancy and festive!"
+msgstr "華麗麗，喜洋洋！"
 
 #. STRINGS.SKIN_DESCRIPTIONS.goldenaxe_invisible
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenaxe_invisible"
@@ -376671,6 +376821,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenaxe_northern"
 msgid "A resplendent golden axe, its design reminiscent of days of yore."
 msgstr "華麗的金斧頭，古代遺物。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.goldenpickaxe_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenpickaxe_advent"
+msgid "Fancy and festive!"
+msgstr "華麗麗，喜洋洋！"
+
 #. STRINGS.SKIN_DESCRIPTIONS.goldenpickaxe_invisible
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenpickaxe_invisible"
 msgid "Convey an incredibly convincing impression of an expensive pickaxe."
@@ -376681,10 +376836,20 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenpickaxe_northern"
 msgid "A resplendent golden pickaxe, its design reminiscent of days of yore."
 msgstr "華麗的金鶴嘴鋤，古代遺物。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.goldenpitchfork_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenpitchfork_advent"
+msgid "Fancy and festive!"
+msgstr "華麗麗，喜洋洋！"
+
 #. STRINGS.SKIN_DESCRIPTIONS.goldenpitchfork_invisible
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenpitchfork_invisible"
 msgid "Convey an incredibly convincing impression of an expensive pitchfork."
 msgstr "傳達出一個難以置信的昂貴乾草叉的形象。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.goldenshovel_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenshovel_advent"
+msgid "Fancy and festive!"
+msgstr "華麗麗，喜洋洋！"
 
 #. STRINGS.SKIN_DESCRIPTIONS.goldenshovel_invisible
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.goldenshovel_invisible"
@@ -378030,6 +378195,11 @@ msgstr "n/a"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.hutch_swamp"
 msgid "Feel like confronting the void? Just look into his eyes!"
 msgstr "想直面虛空嗎？那就直視他的眼睛吧！"
+
+#. STRINGS.SKIN_DESCRIPTIONS.icebox_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.icebox_advent"
+msgid "Don't skimp on the icing!"
+msgstr "雪上加霜，多多益善！"
 
 #. STRINGS.SKIN_DESCRIPTIONS.icebox_coffin
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.icebox_coffin"
@@ -380290,6 +380460,21 @@ msgstr "n/a"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.minerhat_western"
 msgid "There's gold in them caves!"
 msgstr "山洞裡頭有黃金！"
+
+#. STRINGS.SKIN_DESCRIPTIONS.minisign_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.minisign_advent"
+msgid "This is your sign to start decorating for the holidays."
+msgstr "看到這塊牌子，就該開始佈置節日裝飾了。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.minisign_advent_drawn
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.minisign_advent_drawn"
+msgid "n/a"
+msgstr "n/a"
+
+#. STRINGS.SKIN_DESCRIPTIONS.minisign_advent_item
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.minisign_advent_item"
+msgid "n/a"
+msgstr "n/a"
 
 #. STRINGS.SKIN_DESCRIPTIONS.minisign_cawnival
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.minisign_cawnival"
@@ -383436,6 +383621,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.piggyback_shadow"
 msgid "Little piggies gave their hides so you could carry more things."
 msgstr "小豬們獻出了皮，好讓你多裝點東西。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.pighouse_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.pighouse_advent"
+msgid "A tastefully decorated cookie abode."
+msgstr "一座裝修很有品味的餅乾小屋。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.pighouse_cabin
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pighouse_cabin"
 msgid "That pig will be snug as a bug in a rug."
@@ -384315,6 +384505,21 @@ msgstr "生存與繁榮的界限，在於你品嘗的滋味有多豐富。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.portable_spicer_survivor_item"
 msgid "The line between surviving and thriving lies in the richness of the flavors you savor."
 msgstr "生存與繁榮的界限，在於你品嘗的滋味有多豐富。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent"
+msgid "Cultivate a little extra Winter's Feast cheer."
+msgstr "多培育一點冬季盛宴的歡樂。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent2
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent2"
+msgid "n/a"
+msgstr "n/a"
+
+#. STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent3
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.pottedfern_advent3"
+msgid "n/a"
+msgstr "n/a"
 
 #. STRINGS.SKIN_DESCRIPTIONS.pottedfern_cotl
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pottedfern_cotl"
@@ -385746,6 +385951,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.razor_straight"
 msgid "Get ready for another close shave."
 msgstr "感受剃刀貼臉後的鋒利吧。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.record_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.record_advent"
+msgid "The holidays always roll back around in record time."
+msgstr "一轉眼，節日又轉回來了。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.record_creepyforest
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.record_creepyforest"
 msgid "Lost in the woods? We have a song for that!"
@@ -386141,6 +386351,16 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.saddle_basic_yotbalt"
 msgid "The best seat in the house for beefalo-related festivities."
 msgstr "觀看皮弗婁牛節慶活動的最佳位置。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.saddle_race_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.saddle_race_advent"
+msgid "Dash away, dash away all!"
+msgstr "衝啊，衝啊，大家一起衝啊！"
+
+#. STRINGS.SKIN_DESCRIPTIONS.saddle_war_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.saddle_war_advent"
+msgid "Enforce your Winter's Feast itinerary with an iron fist."
+msgstr "冬季盛宴的行程，必須鐵腕執行！"
+
 #. STRINGS.SKIN_DESCRIPTIONS.saltbox_kitchen
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.saltbox_kitchen"
 msgid "A sweet design for salty storage."
@@ -386183,7 +386403,7 @@ msgstr "隨心所欲地創作精巧的石雕吧。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.sculptingtable_swamp
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.sculptingtable_swamp"
-msgid "A stone sculting swampy spin-off."
+msgid "A stone sculpting swampy spin-off."
 msgstr "沼澤風格的石雕工桌。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.seafaring_prototyper_lighthouse
@@ -386515,6 +386735,11 @@ msgstr "是，大廚！"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.spicepack_survivor"
 msgid "The preferred carryall of the vagabond chef."
 msgstr "流浪大廚的旅行包之選。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.stagehand_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.stagehand_advent"
+msgid "This \"table\" is the centerpiece of any Winter's Feast party."
+msgstr "不管哪場冬季盛宴派對，這張“茶几”都是焦點。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.stagehand_carpet
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.stagehand_carpet"
@@ -386915,6 +387140,11 @@ msgstr "真金火煉的姐妹情的象徵。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.tophat_wizard"
 msgid "Every self-respecting wizard requires a tall pointy hat."
 msgstr "每個有自尊心的巫師都需要一頂高高的尖帽。"
+
+#. STRINGS.SKIN_DESCRIPTIONS.torch_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.torch_advent"
+msgid "May your night be merry and bright."
+msgstr "願你的夜晚歡樂明亮。"
 
 #. STRINGS.SKIN_DESCRIPTIONS.torch_barber
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.torch_barber"
@@ -387495,6 +387725,11 @@ msgstr "我們可以從一個人書架上的書來充分看出其性格。"
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.wall_wood_ornateitem"
 msgid "n/a"
 msgstr "n/a"
+
+#. STRINGS.SKIN_DESCRIPTIONS.walrushat_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.walrushat_advent"
+msgid "Wishing you a very berry holiday!"
+msgstr "祝你度過一個“莓”好的假日！"
 
 #. STRINGS.SKIN_DESCRIPTIONS.walrushat_blue
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.walrushat_blue"
@@ -389531,6 +389766,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.winonabattery_low_spike"
 msgid "A brutish display of power."
 msgstr "野蠻地展示力量。"
 
+#. STRINGS.SKIN_DESCRIPTIONS.winterhat_advent
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.winterhat_advent"
+msgid "Don't worry, it's a faux fir."
+msgstr "放心，製作過程中沒有冷杉受到傷害。"
+
 #. STRINGS.SKIN_DESCRIPTIONS.winterhat_bearger
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.winterhat_bearger"
 msgid "Hats off to a ferocious forest foe."
@@ -391066,6 +391306,11 @@ msgctxt "STRINGS.SKIN_NAMES.armor_voidcloth_spooky"
 msgid "Void Rags"
 msgstr "虛空破布衫"
 
+#. STRINGS.SKIN_NAMES.armor_wood_advent
+msgctxt "STRINGS.SKIN_NAMES.armor_wood_advent"
+msgid "Gift-Wrapped Wood Armor"
+msgstr "禮品包裝木甲"
+
 #. STRINGS.SKIN_NAMES.armor_wood_fangedcollar
 msgctxt "STRINGS.SKIN_NAMES.armor_wood_fangedcollar"
 msgid "Jagged Wood Armor"
@@ -391135,6 +391380,11 @@ msgstr "怒放斧"
 msgctxt "STRINGS.SKIN_NAMES.axe_victorian"
 msgid "Fanciful Axe"
 msgstr "華麗斧頭"
+
+#. STRINGS.SKIN_NAMES.backpack_advent
+msgctxt "STRINGS.SKIN_NAMES.backpack_advent"
+msgid "Yule Lug"
+msgstr "聖誕大禮包"
 
 #. STRINGS.SKIN_NAMES.backpack_babybeef
 msgctxt "STRINGS.SKIN_NAMES.backpack_babybeef"
@@ -394636,6 +394886,11 @@ msgctxt "STRINGS.SKIN_NAMES.bookstation_house"
 msgid "Bookhouse"
 msgstr "書房"
 
+#. STRINGS.SKIN_NAMES.boomerang_advent
+msgctxt "STRINGS.SKIN_NAMES.boomerang_advent"
+msgid "Missiletoe"
+msgstr "槲寄鏢"
+
 #. STRINGS.SKIN_NAMES.boomerang_bananarang
 msgctxt "STRINGS.SKIN_NAMES.boomerang_bananarang"
 msgid "Bananarang"
@@ -394650,6 +394905,11 @@ msgstr "殘月迴旋鏢"
 msgctxt "STRINGS.SKIN_NAMES.boomerang_tiger"
 msgid "Tiger Boomerang"
 msgstr "老虎迴旋鏢"
+
+#. STRINGS.SKIN_NAMES.brush_advent
+msgctxt "STRINGS.SKIN_NAMES.brush_advent"
+msgid "Festive Brush"
+msgstr "節慶刷子"
 
 #. STRINGS.SKIN_NAMES.bugnet_frog
 msgctxt "STRINGS.SKIN_NAMES.bugnet_frog"
@@ -394761,6 +395021,11 @@ msgctxt "STRINGS.SKIN_NAMES.bushhat_swamp"
 msgid "Mossberry Hat"
 msgstr "苔蘚漿果帽"
 
+#. STRINGS.SKIN_NAMES.campfire_advent
+msgctxt "STRINGS.SKIN_NAMES.campfire_advent"
+msgid "Candy Cane Campfire"
+msgstr "枴杖糖營火"
+
 #. STRINGS.SKIN_NAMES.campfire_cabin
 msgctxt "STRINGS.SKIN_NAMES.campfire_cabin"
 msgid "Survivalist Campfire"
@@ -394800,6 +395065,16 @@ msgstr "腐敗手杖"
 msgctxt "STRINGS.SKIN_NAMES.cane_victorian"
 msgid "Goatshead Cane"
 msgstr "山羊頭手杖"
+
+#. STRINGS.SKIN_NAMES.cartographydesk_advent
+msgctxt "STRINGS.SKIN_NAMES.cartographydesk_advent"
+msgid "Gift-Mapping Station"
+msgstr "禮尚往來製圖桌"
+
+#. STRINGS.SKIN_NAMES.catcoonhat_advent
+msgctxt "STRINGS.SKIN_NAMES.catcoonhat_advent"
+msgid "Festive Fluff Cat Cap"
+msgstr "節慶絨毛貓帽"
 
 #. STRINGS.SKIN_NAMES.catcoonhat_clown
 msgctxt "STRINGS.SKIN_NAMES.catcoonhat_clown"
@@ -395090,6 +395365,11 @@ msgstr "浣貓花燈"
 msgctxt "STRINGS.SKIN_NAMES.decor_lamp_western"
 msgid "Parlor Lamp"
 msgstr "客廳檯燈"
+
+#. STRINGS.SKIN_NAMES.decor_phonograph_advent
+msgctxt "STRINGS.SKIN_NAMES.decor_phonograph_advent"
+msgid "Gingerbread Gramophone"
+msgstr "薑餅留聲機"
 
 #. STRINGS.SKIN_NAMES.decor_phonograph_cawnival
 msgctxt "STRINGS.SKIN_NAMES.decor_phonograph_cawnival"
@@ -395835,6 +396115,11 @@ msgstr "脫帽禮表情"
 msgctxt "STRINGS.SKIN_NAMES.emote_yawn"
 msgid "Yawn Emote"
 msgstr "打哈欠的表情"
+
+#. STRINGS.SKIN_NAMES.endtable_advent
+msgctxt "STRINGS.SKIN_NAMES.endtable_advent"
+msgid "Holiday Punch Table"
+msgstr "節日潘趣茶几"
 
 #. STRINGS.SKIN_NAMES.endtable_carpet
 msgctxt "STRINGS.SKIN_NAMES.endtable_carpet"
@@ -397096,6 +397381,11 @@ msgctxt "STRINGS.SKIN_NAMES.fencegate_victorianbronze_item"
 msgid "Antique Bronze Gate"
 msgstr "古董青銅門"
 
+#. STRINGS.SKIN_NAMES.firepit_advent
+msgctxt "STRINGS.SKIN_NAMES.firepit_advent"
+msgid "Festive Fireplace"
+msgstr "節慶壁爐"
+
 #. STRINGS.SKIN_NAMES.firepit_baker
 msgctxt "STRINGS.SKIN_NAMES.firepit_baker"
 msgid "Homestyle Hearth"
@@ -397381,6 +397671,11 @@ msgctxt "STRINGS.SKIN_NAMES.goggleshat_fedora"
 msgid "Gumshoe Goggles"
 msgstr "偵探護目鏡"
 
+#. STRINGS.SKIN_NAMES.golden_farmhoe_advent
+msgctxt "STRINGS.SKIN_NAMES.golden_farmhoe_advent"
+msgid "Pepperminted Garden Hoe"
+msgstr "薄荷金園藝鋤"
+
 #. STRINGS.SKIN_NAMES.golden_farmhoe_garden
 msgctxt "STRINGS.SKIN_NAMES.golden_farmhoe_garden"
 msgid "Beespoke Garden Hoe"
@@ -397390,6 +397685,11 @@ msgstr "訂制園藝鋤"
 msgctxt "STRINGS.SKIN_NAMES.golden_farmhoe_invisible"
 msgid "Pantomimed Splendid Garden Hoe"
 msgstr "擬真黃金園藝鋤"
+
+#. STRINGS.SKIN_NAMES.goldenaxe_advent
+msgctxt "STRINGS.SKIN_NAMES.goldenaxe_advent"
+msgid "Pepperminted Axe"
+msgstr "薄荷金斧頭"
 
 #. STRINGS.SKIN_NAMES.goldenaxe_invisible
 msgctxt "STRINGS.SKIN_NAMES.goldenaxe_invisible"
@@ -397401,6 +397701,11 @@ msgctxt "STRINGS.SKIN_NAMES.goldenaxe_northern"
 msgid "Ornate Nordic Axe"
 msgstr "華麗北歐斧頭"
 
+#. STRINGS.SKIN_NAMES.goldenpickaxe_advent
+msgctxt "STRINGS.SKIN_NAMES.goldenpickaxe_advent"
+msgid "Pepperminted Pickaxe"
+msgstr "薄荷金鶴嘴鋤"
+
 #. STRINGS.SKIN_NAMES.goldenpickaxe_invisible
 msgctxt "STRINGS.SKIN_NAMES.goldenpickaxe_invisible"
 msgid "Pantomimed Opulent Pickaxe"
@@ -397411,10 +397716,20 @@ msgctxt "STRINGS.SKIN_NAMES.goldenpickaxe_northern"
 msgid "Ornate Nordic Pickaxe"
 msgstr "華麗北歐鶴嘴鋤"
 
+#. STRINGS.SKIN_NAMES.goldenpitchfork_advent
+msgctxt "STRINGS.SKIN_NAMES.goldenpitchfork_advent"
+msgid "Pepperminted Pitchfork"
+msgstr "薄荷金乾草叉"
+
 #. STRINGS.SKIN_NAMES.goldenpitchfork_invisible
 msgctxt "STRINGS.SKIN_NAMES.goldenpitchfork_invisible"
 msgid "Pantomimed Snazzy Pitchfork"
 msgstr "擬真黃金乾草叉"
+
+#. STRINGS.SKIN_NAMES.goldenshovel_advent
+msgctxt "STRINGS.SKIN_NAMES.goldenshovel_advent"
+msgid "Pepperminted Shovel"
+msgstr "薄荷金鏟子"
 
 #. STRINGS.SKIN_NAMES.goldenshovel_invisible
 msgctxt "STRINGS.SKIN_NAMES.goldenshovel_invisible"
@@ -398760,6 +399075,11 @@ msgstr "鬥魚蠻力星空"
 msgctxt "STRINGS.SKIN_NAMES.hutch_swamp"
 msgid "Hollow Gaze Hutch"
 msgstr "空洞凝視哈奇"
+
+#. STRINGS.SKIN_NAMES.icebox_advent
+msgctxt "STRINGS.SKIN_NAMES.icebox_advent"
+msgid "Frosted Ice Box"
+msgstr "糖霜冰箱"
 
 #. STRINGS.SKIN_NAMES.icebox_coffin
 msgctxt "STRINGS.SKIN_NAMES.icebox_coffin"
@@ -401020,6 +401340,21 @@ msgstr "鑲邊照明燈"
 msgctxt "STRINGS.SKIN_NAMES.minerhat_western"
 msgid "Ol' Miner Headlamp"
 msgstr "老礦工頭燈"
+
+#. STRINGS.SKIN_NAMES.minisign_advent
+msgctxt "STRINGS.SKIN_NAMES.minisign_advent"
+msgid "Festive Mini Sign"
+msgstr "節慶小木牌"
+
+#. STRINGS.SKIN_NAMES.minisign_advent_drawn
+msgctxt "STRINGS.SKIN_NAMES.minisign_advent_drawn"
+msgid "Festive Mini Sign"
+msgstr "節慶小木牌"
+
+#. STRINGS.SKIN_NAMES.minisign_advent_item
+msgctxt "STRINGS.SKIN_NAMES.minisign_advent_item"
+msgid "Festive Mini Sign"
+msgstr "節慶小木牌"
 
 #. STRINGS.SKIN_NAMES.minisign_cawnival
 msgctxt "STRINGS.SKIN_NAMES.minisign_cawnival"
@@ -404166,6 +404501,11 @@ msgctxt "STRINGS.SKIN_NAMES.piggyback_shadow"
 msgid "Sanguine Pack"
 msgstr "血色揹包"
 
+#. STRINGS.SKIN_NAMES.pighouse_advent
+msgctxt "STRINGS.SKIN_NAMES.pighouse_advent"
+msgid "Giant Gingerbread Pig House"
+msgstr "巨型薑餅豬屋"
+
 #. STRINGS.SKIN_NAMES.pighouse_cabin
 msgctxt "STRINGS.SKIN_NAMES.pighouse_cabin"
 msgid "Thatched Cottage"
@@ -405045,6 +405385,21 @@ msgstr "石制香料站"
 msgctxt "STRINGS.SKIN_NAMES.portable_spicer_survivor_item"
 msgid "Stoneware Seasoning Station"
 msgstr "石制香料站"
+
+#. STRINGS.SKIN_NAMES.pottedfern_advent
+msgctxt "STRINGS.SKIN_NAMES.pottedfern_advent"
+msgid "Potted Mini Tree"
+msgstr "迷你樹盆栽"
+
+#. STRINGS.SKIN_NAMES.pottedfern_advent2
+msgctxt "STRINGS.SKIN_NAMES.pottedfern_advent2"
+msgid "Potted Mini Tree"
+msgstr "迷你樹盆栽"
+
+#. STRINGS.SKIN_NAMES.pottedfern_advent3
+msgctxt "STRINGS.SKIN_NAMES.pottedfern_advent3"
+msgid "Potted Mini Tree"
+msgstr "迷你樹盆栽"
 
 #. STRINGS.SKIN_NAMES.pottedfern_cotl
 msgctxt "STRINGS.SKIN_NAMES.pottedfern_cotl"
@@ -406476,6 +406831,11 @@ msgctxt "STRINGS.SKIN_NAMES.razor_straight"
 msgid "Straight Razor"
 msgstr "折疊式剃刀"
 
+#. STRINGS.SKIN_NAMES.record_advent
+msgctxt "STRINGS.SKIN_NAMES.record_advent"
+msgid "Winter's Feast"
+msgstr "冬季盛宴"
+
 #. STRINGS.SKIN_NAMES.record_creepyforest
 msgctxt "STRINGS.SKIN_NAMES.record_creepyforest"
 msgid "Creepy Forest"
@@ -406871,6 +407231,16 @@ msgctxt "STRINGS.SKIN_NAMES.saddle_basic_yotbalt"
 msgid "Festive Saddle"
 msgstr "喜慶鞍具"
 
+#. STRINGS.SKIN_NAMES.saddle_race_advent
+msgctxt "STRINGS.SKIN_NAMES.saddle_race_advent"
+msgid "Dasher Saddle"
+msgstr "猛衝者鞍具"
+
+#. STRINGS.SKIN_NAMES.saddle_war_advent
+msgctxt "STRINGS.SKIN_NAMES.saddle_war_advent"
+msgid "Holiday Throne Saddle"
+msgstr "節日王座鞍具"
+
 #. STRINGS.SKIN_NAMES.saltbox_kitchen
 msgctxt "STRINGS.SKIN_NAMES.saltbox_kitchen"
 msgid "Charming Salt Tin"
@@ -407245,6 +407615,11 @@ msgstr "精緻廚師袋"
 msgctxt "STRINGS.SKIN_NAMES.spicepack_survivor"
 msgid "Kitchen Scraps Sack"
 msgstr "廚餘垃圾袋"
+
+#. STRINGS.SKIN_NAMES.stagehand_advent
+msgctxt "STRINGS.SKIN_NAMES.stagehand_advent"
+msgid "Holiday Punch Stagehand"
+msgstr "節日潘趣舞台之手"
 
 #. STRINGS.SKIN_NAMES.stagehand_carpet
 msgctxt "STRINGS.SKIN_NAMES.stagehand_carpet"
@@ -407645,6 +408020,11 @@ msgstr "火爆女巫帽"
 msgctxt "STRINGS.SKIN_NAMES.tophat_wizard"
 msgid "Dark Wizard's Hat"
 msgstr "黑巫師帽"
+
+#. STRINGS.SKIN_NAMES.torch_advent
+msgctxt "STRINGS.SKIN_NAMES.torch_advent"
+msgid "Candy Cane Torch"
+msgstr "枴杖糖火炬"
 
 #. STRINGS.SKIN_NAMES.torch_barber
 msgctxt "STRINGS.SKIN_NAMES.torch_barber"
@@ -408225,6 +408605,11 @@ msgstr "胡桃木書架"
 msgctxt "STRINGS.SKIN_NAMES.wall_wood_ornateitem"
 msgid "Walnut Bookstack"
 msgstr "胡桃木書架"
+
+#. STRINGS.SKIN_NAMES.walrushat_advent
+msgctxt "STRINGS.SKIN_NAMES.walrushat_advent"
+msgid "Holly Berry Tammie"
+msgstr "冬青果貝雷帽"
 
 #. STRINGS.SKIN_NAMES.walrushat_blue
 msgctxt "STRINGS.SKIN_NAMES.walrushat_blue"
@@ -410260,6 +410645,11 @@ msgstr "鋸齒發電機"
 msgctxt "STRINGS.SKIN_NAMES.winonabattery_low_spike"
 msgid "Jagged Generator"
 msgstr "鋸齒發電機"
+
+#. STRINGS.SKIN_NAMES.winterhat_advent
+msgctxt "STRINGS.SKIN_NAMES.winterhat_advent"
+msgid "Festive Fir Hat"
+msgstr "節慶冷杉帽"
 
 #. STRINGS.SKIN_NAMES.winterhat_bearger
 msgctxt "STRINGS.SKIN_NAMES.winterhat_bearger"
@@ -413501,6 +413891,11 @@ msgctxt "STRINGS.SKIN_TAG_CATEGORIES.CLOTHINGTYPE.CLOTHING_LEGS"
 msgid "Legs"
 msgstr "腿"
 
+#. STRINGS.SKIN_TAG_CATEGORIES.COLLECTION.ADVENT
+msgctxt "STRINGS.SKIN_TAG_CATEGORIES.COLLECTION.ADVENT"
+msgid "Finder's Feast Collection"
+msgstr "尋寶盛宴系列"
+
 #. STRINGS.SKIN_TAG_CATEGORIES.COLLECTION.ADVENTURE
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.COLLECTION.ADVENTURE"
 msgid "Adventurer's Collection"
@@ -414181,6 +414576,11 @@ msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.BOOMERANG"
 msgid "Boomerang"
 msgstr "迴旋鏢"
 
+#. STRINGS.SKIN_TAG_CATEGORIES.ITEM.BRUSH
+msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.BRUSH"
+msgid "Brush"
+msgstr "刷子"
+
 #. STRINGS.SKIN_TAG_CATEGORIES.ITEM.BUGNET
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.BUGNET"
 msgid "Bug Net"
@@ -414210,6 +414610,11 @@ msgstr "營火"
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.CANE"
 msgid "Cane"
 msgstr "手杖"
+
+#. STRINGS.SKIN_TAG_CATEGORIES.ITEM.CARTOGRAPHYDESK
+msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.CARTOGRAPHYDESK"
+msgid "Cartographer's Desk"
+msgstr "製圖桌"
 
 #. STRINGS.SKIN_TAG_CATEGORIES.ITEM.CATCOONHAT
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.CATCOONHAT"
@@ -414810,6 +415215,16 @@ msgstr "銩礦棒"
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.SADDLE_BASIC"
 msgid "Saddle"
 msgstr "鞍具"
+
+#. STRINGS.SKIN_TAG_CATEGORIES.ITEM.SADDLE_RACE
+msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.SADDLE_RACE"
+msgid "Glossamer Saddle"
+msgstr "閃亮鞍具"
+
+#. STRINGS.SKIN_TAG_CATEGORIES.ITEM.SADDLE_WAR
+msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.SADDLE_WAR"
+msgid "War Saddle"
+msgstr "戰爭鞍具"
 
 #. STRINGS.SKIN_TAG_CATEGORIES.ITEM.SALTBOX
 msgctxt "STRINGS.SKIN_TAG_CATEGORIES.ITEM.SALTBOX"
@@ -419929,7 +420344,7 @@ msgstr "可你最恐懼的東西，卻藏在內心。"
 #. STRINGS.STALKER_NPC_PERFORM_CORRUPT.1
 msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.1"
 msgid "Awaken to your new life... horrific and fleeting as it may be."
-msgstr "醒來，迎接你的新生……哪怕它恐怖而短暫"
+msgstr "醒來，迎接你的新生……哪怕它恐怖而短暫。"
 
 #. STRINGS.STALKER_NPC_PERFORM_CORRUPT.2
 msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.2"
@@ -424926,6 +425341,11 @@ msgctxt "STRINGS.UI.CONTROLSSCREEN.CONTROL_SELECT"
 msgid " -- Select new input -- "
 msgstr "-- 選擇新輸入方式 -- "
 
+#. STRINGS.UI.CONTROLSSCREEN.CONTROL_SELECT_NEEDS_MOUSE
+msgctxt "STRINGS.UI.CONTROLSSCREEN.CONTROL_SELECT_NEEDS_MOUSE"
+msgid "Please use mouse mode to bind."
+msgstr "請使用鼠標模式進行綁定。"
+
 #. STRINGS.UI.CONTROLSSCREEN.DEFAULT_CONTROL_TEXT
 msgctxt "STRINGS.UI.CONTROLSSCREEN.DEFAULT_CONTROL_TEXT"
 msgid "Default: %s"
@@ -425843,13 +426263,13 @@ msgstr "DualSense™無線手柄"
 
 #. STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.13
 msgctxt "STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.13"
-msgid "Joy-Con™ (L)"
-msgstr "Joy-Con™ （左）"
+msgid "Joy-Con (L)"
+msgstr "Joy-Con （左）"
 
 #. STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.14
 msgctxt "STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.14"
-msgid "Joy-Con™ (R)"
-msgstr "Joy-Con™ （右）"
+msgid "Joy-Con (R)"
+msgstr "Joy-Con （右）"
 
 #. STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.2
 msgctxt "STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.2"
@@ -428110,6 +428530,11 @@ msgstr "Omar Al-Saadi"
 msgctxt "STRINGS.UI.CREDITS.NAMES.94"
 msgid "Nathan Bosia"
 msgstr "Nathan Bosia"
+
+#. STRINGS.UI.CREDITS.NAMES.95
+msgctxt "STRINGS.UI.CREDITS.NAMES.95"
+msgid "Hailey Sato"
+msgstr ""
 
 #. STRINGS.UI.CREDITS.NX_THANKS
 msgctxt "STRINGS.UI.CREDITS.NX_THANKS"
@@ -430731,6 +431156,26 @@ msgctxt "STRINGS.UI.EULADIALOG.DECLINE_CONFIRMATION_TITLE"
 msgid "Decline the EULA?"
 msgstr "拒絕使用者授權合約？"
 
+#. STRINGS.UI.EULADIALOG.PLAYER_2_NOT_NOW
+msgctxt "STRINGS.UI.EULADIALOG.PLAYER_2_NOT_NOW"
+msgid "Not Now"
+msgstr "現在不要"
+
+#. STRINGS.UI.EULADIALOG.PLAYER_2_REQUIRED_BODY
+msgctxt "STRINGS.UI.EULADIALOG.PLAYER_2_REQUIRED_BODY"
+msgid "Player 2 must accept the End User License Agreement to play online."
+msgstr "玩家 2 必須接受最終用户許可協議才能進行在線遊戲。"
+
+#. STRINGS.UI.EULADIALOG.PLAYER_2_REQUIRED_TITLE
+msgctxt "STRINGS.UI.EULADIALOG.PLAYER_2_REQUIRED_TITLE"
+msgid "Agreement Required"
+msgstr "需要接受協議"
+
+#. STRINGS.UI.EULADIALOG.PLAYER_2_REVIEW
+msgctxt "STRINGS.UI.EULADIALOG.PLAYER_2_REVIEW"
+msgid "Review"
+msgstr "查閲"
+
 #. STRINGS.UI.EULADIALOG.TITLE
 msgctxt "STRINGS.UI.EULADIALOG.TITLE"
 msgid "End User License Agreement"
@@ -433011,6 +433456,116 @@ msgctxt "STRINGS.UI.MAINSCREEN.FRESHBUILD"
 msgid "Fresh Build!"
 msgstr "最新版！"
 
+#. STRINGS.UI.MAINSCREEN.GAMESHARE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE"
+msgid "Start GameShare"
+msgstr "開始遊戲分享"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_COMMERCE_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_COMMERCE_BODY"
+msgid "This feature is unavailable while GameShare is active."
+msgstr "遊戲分享進行期間無法使用此功能。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_COMMERCE_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_COMMERCE_TITLE"
+msgid "GameShare Active"
+msgstr "遊戲分享進行中"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_LOCAL_PLAY_LIMITED_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_LOCAL_PLAY_LIMITED_TITLE"
+msgid "Local Play Limited"
+msgstr "本地遊戲受限"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_LOGIN_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_LOGIN_BODY"
+msgid "Logging in will end your GameShare session. Do you want to continue?"
+msgstr "登錄將結束當前的遊戲分享。是否繼續？"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_LOGOUT_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_LOGOUT_BODY"
+msgid "Logging out will end your GameShare session. Do you want to continue?"
+msgstr "退出登錄將結束當前的遊戲分享。是否繼續？"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_LOGOUT_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_LOGOUT_TITLE"
+msgid "GameShare Active"
+msgstr "遊戲分享進行中"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_GAMECHAT
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_GAMECHAT"
+msgid "GameChat"
+msgstr "遊戲聊天"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_NEARBY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_NEARBY"
+msgid "Nearby"
+msgstr "附近的人"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_SELECTION_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_SELECTION_BODY"
+msgid "How would you like to start GameShare?"
+msgstr "你想以哪種方式開始遊戲分享？"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_SELECTION_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_MODE_SELECTION_TITLE"
+msgid "Start GameShare"
+msgstr "開始遊戲分享"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_OFFLINE_ONLY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_OFFLINE_ONLY"
+msgid "GameShare is limited to Offline Play only."
+msgstr "遊戲分享僅限離線遊戲。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_ONLINE_UNAVAILABLE_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_ONLINE_UNAVAILABLE_TITLE"
+msgid "Online Play Unavailable"
+msgstr "在線遊戲不可用"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_STOP
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_STOP"
+msgid "Stop GameShare"
+msgstr "停止遊戲分享"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_BROWSE_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_BROWSE_BODY"
+msgid "The game browser is unavailable while GameShare is active. Please use \"Host Game\" to start a game (or end GameShare to browse games)."
+msgstr "遊戲分享進行期間無法使用遊戲瀏覽器。請使用“創建遊戲”來開始遊戲（或結束遊戲分享以瀏覽遊戲）。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_BROWSE_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_BROWSE_TITLE"
+msgid "Game Browser Disabled"
+msgstr "遊戲瀏覽器已禁用"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_DIRECT_JOIN_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_DIRECT_JOIN_BODY"
+msgid "You cannot join this game while GameShare is active."
+msgstr "遊戲分享進行期間無法加入此遊戲。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_INVITE_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_INVITE_BODY"
+msgid "You cannot join an invited game while GameShare is active."
+msgstr "遊戲分享進行期間無法加入受邀的遊戲。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_SPLITSCREEN_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_SPLITSCREEN_BODY"
+msgid "GameShare cannot be started while a second player is present.\n\nPlease remove the second player and try again."
+msgstr "存在第二名玩家時無法開始遊戲分享。\n\n請移除第二名玩家後重試。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_TITLE
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_TITLE"
+msgid "GameShare Unavailable"
+msgstr "遊戲分享不可用"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_UGC_BODY
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_UNAVAILABLE_UGC_BODY"
+msgid "GameShare is disabled due to parental control settings for your account."
+msgstr "由於您賬號的家長監護設置，遊戲分享已被禁用。"
+
+#. STRINGS.UI.MAINSCREEN.GAMESHARE_WARNING_LOCAL_LAN
+msgctxt "STRINGS.UI.MAINSCREEN.GAMESHARE_WARNING_LOCAL_LAN"
+msgid "This server will be limited to you and your GameShare guest. Players will not be able to receive or use Collection Items in this world."
+msgstr "此服務器將僅限你和你的遊戲分享訪客使用。玩家無法在這個世界中接收或使用收藏物品。"
+
 #. STRINGS.UI.MAINSCREEN.GAMEWIZARD
 msgctxt "STRINGS.UI.MAINSCREEN.GAMEWIZARD"
 msgid "Game Wizard"
@@ -433626,6 +434181,11 @@ msgctxt "STRINGS.UI.MAINSCREEN.SURE"
 msgid "Are you sure?"
 msgstr "你確定嗎？"
 
+#. STRINGS.UI.MAINSCREEN.SWITCH2_UPGRADE
+msgctxt "STRINGS.UI.MAINSCREEN.SWITCH2_UPGRADE"
+msgid "Nintendo Switch 2 Edition"
+msgstr "Nintendo Switch 2 Edition"
+
 #. STRINGS.UI.MAINSCREEN.TESTING
 msgctxt "STRINGS.UI.MAINSCREEN.TESTING"
 msgid "This is the testing branch!"
@@ -433671,6 +434231,11 @@ msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_FESTIVALEVENT.QUAGMIRE"
 msgid "Prepare offerings for the Altar of Gnaw in this limited-time event!"
 msgstr "在此限時活動中為饕餮祭壇準備貢品！"
 
+#. STRINGS.UI.MAINSCREEN.TOOLTIP_GAMESHARE
+msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_GAMESHARE"
+msgid "Invite a guest to play together via GameShare"
+msgstr "通過遊戲分享邀請訪客一起遊玩"
+
 #. STRINGS.UI.MAINSCREEN.TOOLTIP_HOST
 msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_HOST"
 msgid "Start your own server"
@@ -433710,6 +434275,11 @@ msgstr "立即開始遊戲"
 msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_QUIT"
 msgid "Scram!"
 msgstr "離開！"
+
+#. STRINGS.UI.MAINSCREEN.TOOLTIP_SWITCH2_UPGRADE
+msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_SWITCH2_UPGRADE"
+msgid "The Nintendo Switch 2 Edition upgrade pack is available in Nintendo eShop"
+msgstr "Nintendo Switch 2 Edition升級通行證現已在Nintendo eShop發售"
 
 #. STRINGS.UI.MAINSCREEN.TOOLTIP_WIZARD
 msgctxt "STRINGS.UI.MAINSCREEN.TOOLTIP_WIZARD"
@@ -435746,6 +436316,11 @@ msgctxt "STRINGS.UI.OPTIONS.ADVANCED"
 msgid "Advanced"
 msgstr "高級"
 
+#. STRINGS.UI.OPTIONS.ALTER_BINDINGS
+msgctxt "STRINGS.UI.OPTIONS.ALTER_BINDINGS"
+msgid "Customize"
+msgstr "自定義"
+
 #. STRINGS.UI.OPTIONS.AMBIENT
 msgctxt "STRINGS.UI.OPTIONS.AMBIENT"
 msgid "Ambient Volume:"
@@ -436061,6 +436636,46 @@ msgctxt "STRINGS.UI.OPTIONS.FX"
 msgid "Sound FX Volume:"
 msgstr "音效音量："
 
+#. STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_BODY
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_BODY"
+msgid "Applying this change will end your GameShare session. Do you want to continue?"
+msgstr "應用此更改將結束當前的遊戲分享。是否繼續？"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_TITLE
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_TITLE"
+msgid "GameShare Active"
+msgstr "遊戲分享進行中"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA"
+msgid "Delete GameShare Data"
+msgstr "刪除遊戲分享數據"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_BODY
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_BODY"
+msgid "All GameShare guests share one set of saved progress on this console. Deleting it clears that progress so the next guest starts fresh."
+msgstr "此主機上的所有遊戲分享訪客共用同一份存檔進度。刪除後將清除該進度，下一位訪客將從頭開始。"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_CONFIRM
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_CONFIRM"
+msgid "Delete"
+msgstr "刪除"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_DONE_BODY
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_DONE_BODY"
+msgid "GameShare data has been deleted."
+msgstr "遊戲分享數據已刪除。"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_FAILED_BODY
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_FAILED_BODY"
+msgid "GameShare data could not be deleted. Please try again."
+msgstr "無法刪除遊戲分享數據。請重試。"
+
+#. STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_TITLE
+msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_TITLE"
+msgid "Delete GameShare Data"
+msgstr "刪除遊戲分享數據"
+
 #. STRINGS.UI.OPTIONS.GRAPHICS
 msgctxt "STRINGS.UI.OPTIONS.GRAPHICS"
 msgid "Graphics"
@@ -436171,6 +436786,16 @@ msgctxt "STRINGS.UI.OPTIONS.LANG_TITLE"
 msgid "Language Options"
 msgstr "語言選項"
 
+#. STRINGS.UI.OPTIONS.LAYOUT_VIEW_GAMEPAD
+msgctxt "STRINGS.UI.OPTIONS.LAYOUT_VIEW_GAMEPAD"
+msgid "Controller Controls"
+msgstr "手柄操作"
+
+#. STRINGS.UI.OPTIONS.LAYOUT_VIEW_MOUSE
+msgctxt "STRINGS.UI.OPTIONS.LAYOUT_VIEW_MOUSE"
+msgid "Mouse Controls"
+msgstr "鼠標操作"
+
 #. STRINGS.UI.OPTIONS.LOADING_TIPS
 msgctxt "STRINGS.UI.OPTIONS.LOADING_TIPS"
 msgid "Loading Tips"
@@ -436225,6 +436850,91 @@ msgstr "Steam創意工坊系列"
 msgctxt "STRINGS.UI.OPTIONS.MORE"
 msgid "More"
 msgstr "較多"
+
+#. STRINGS.UI.OPTIONS.MOUSE_AUTO_SWAP_BUTTONS
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_AUTO_SWAP_BUTTONS"
+msgid "Auto Swap Mouse Buttons:"
+msgstr "自動交換鼠標按鍵："
+
+#. STRINGS.UI.OPTIONS.MOUSE_CAMERA_STICK
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CAMERA_STICK"
+msgid "Rotate Camera / Zoom"
+msgstr "旋轉視角/縮放"
+
+#. STRINGS.UI.OPTIONS.MOUSE_CONTROLS
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CONTROLS"
+msgid "Mouse Controls:"
+msgstr "鼠標操作："
+
+#. STRINGS.UI.OPTIONS.MOUSE_CONTROLS_ALWAYS
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CONTROLS_ALWAYS"
+msgid "Always"
+msgstr "總是"
+
+#. STRINGS.UI.OPTIONS.MOUSE_CONTROLS_AUTO
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CONTROLS_AUTO"
+msgid "Auto"
+msgstr "自動"
+
+#. STRINGS.UI.OPTIONS.MOUSE_CONTROLS_NEVER
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CONTROLS_NEVER"
+msgid "Never"
+msgstr "從不"
+
+#. STRINGS.UI.OPTIONS.MOUSE_CUSTOMIZE_DISABLED
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CUSTOMIZE_DISABLED"
+msgid "To enable customization set the Mouse Controls setting to Auto or Always in the Controller section."
+msgstr "如需啓用自定義，請在手柄部分將“鼠標操作”設置為“自動”或“總是”。"
+
+#. STRINGS.UI.OPTIONS.MOUSE_CUSTOMIZE_TITLE
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_CUSTOMIZE_TITLE"
+msgid "Joy-Con 2 Mouse Customization"
+msgstr "Joy-Con 2鼠標自定義"
+
+#. STRINGS.UI.OPTIONS.MOUSE_PREVIEW_TITLE
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_PREVIEW_TITLE"
+msgid "Joy-Con 2 Mouse Preview"
+msgstr "Joy-Con 2鼠標預覽"
+
+#. STRINGS.UI.OPTIONS.MOUSE_PRIMARY_CLICK
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_PRIMARY_CLICK"
+msgid "Primary Click"
+msgstr "主要點擊"
+
+#. STRINGS.UI.OPTIONS.MOUSE_SECONDARY_CLICK
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SECONDARY_CLICK"
+msgid "Secondary Click"
+msgstr "次要點擊"
+
+#. STRINGS.UI.OPTIONS.MOUSE_SHOULDER_PAIRED
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SHOULDER_PAIRED"
+msgid "This action's button swaps controller based on which Joy-Con 2 is being used as the mouse."
+msgstr "此操作的按鍵會根據哪個Joy-Con 2用作鼠標，在左右手柄之間切換。"
+
+#. STRINGS.UI.OPTIONS.MOUSE_SWAP_STICKS
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SWAP_STICKS"
+msgid "Stick Roles:"
+msgstr "搖桿功能："
+
+#. STRINGS.UI.OPTIONS.MOUSE_SWAP_STICKS_SWAPPED
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SWAP_STICKS_SWAPPED"
+msgid "Swapped"
+msgstr "已交換"
+
+#. STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY"
+msgid "Mouse/Controller Delay:"
+msgstr "鼠標/手柄切換延遲："
+
+#. STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY_MS
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY_MS"
+msgid "%d ms"
+msgstr "%d毫秒"
+
+#. STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY_NONE
+msgctxt "STRINGS.UI.OPTIONS.MOUSE_SWITCH_DELAY_NONE"
+msgid "None"
+msgstr "無"
 
 #. STRINGS.UI.OPTIONS.MOVEMENTPREDICTION
 msgctxt "STRINGS.UI.OPTIONS.MOVEMENTPREDICTION"
@@ -436301,6 +437011,26 @@ msgctxt "STRINGS.UI.OPTIONS.POIDISPLAY"
 msgid "Point of Interest Icons:"
 msgstr "興趣點圖標："
 
+#. STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_CONSOLE
+msgctxt "STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_CONSOLE"
+msgid "Prefer In-Game Keyboard:"
+msgstr "優先使用遊戲內鍵盤："
+
+#. STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_EVERYWHERE
+msgctxt "STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_EVERYWHERE"
+msgid "Everywhere"
+msgstr "所有情況"
+
+#. STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_NEVER
+msgctxt "STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_NEVER"
+msgid "Never"
+msgstr "從不"
+
+#. STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_SPLITSCREEN
+msgctxt "STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_SPLITSCREEN"
+msgid "SplitScreen"
+msgstr "分屏"
+
 #. STRINGS.UI.OPTIONS.PROMOTIONS
 msgctxt "STRINGS.UI.OPTIONS.PROMOTIONS"
 msgid "Promotions:"
@@ -436320,6 +437050,21 @@ msgstr "使用兌換碼"
 msgctxt "STRINGS.UI.OPTIONS.REFRESHRATE"
 msgid "Refresh Rate:"
 msgstr "刷新率："
+
+#. STRINGS.UI.OPTIONS.RENDERQUALITY
+msgctxt "STRINGS.UI.OPTIONS.RENDERQUALITY"
+msgid "Render Quality:"
+msgstr "渲染質量："
+
+#. STRINGS.UI.OPTIONS.RENDERQUALITY_PERFORMANCE
+msgctxt "STRINGS.UI.OPTIONS.RENDERQUALITY_PERFORMANCE"
+msgid "Performance"
+msgstr ""
+
+#. STRINGS.UI.OPTIONS.RENDERQUALITY_QUALITY
+msgctxt "STRINGS.UI.OPTIONS.RENDERQUALITY_QUALITY"
+msgid "Quality"
+msgstr "質量"
 
 #. STRINGS.UI.OPTIONS.RESET_LAYOUT
 msgctxt "STRINGS.UI.OPTIONS.RESET_LAYOUT"
@@ -436541,6 +437286,16 @@ msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.10"
 msgid "Move the camera farther from your character."
 msgstr "將視角移到離人物更遠的地方。"
 
+#. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.100
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.100"
+msgid "While placing a structure, hold to turn grid snapping on if it is off, or off if it is on."
+msgstr "放置建築時，按住可切換網格對齊：當前關閉則開啓，當前開啓則關閉。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.101
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.101"
+msgid "While placing a structure, cycle how finely placement snaps to the grid."
+msgstr "放置建築時，循環切換網格對齊的精細程度。"
+
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.11
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.11"
 msgid "Rotate the camera to the left."
@@ -436561,10 +437316,20 @@ msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.14"
 msgid "Open and Close the minimap"
 msgstr "打開和關閉小地圖"
 
+#. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.2
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.2"
+msgid "Attack whatever you are pointing at."
+msgstr "攻擊你所指向的目標。"
+
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.3
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.3"
 msgid "Inspect the current target."
 msgstr "檢查當前目標。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.39
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.39"
+msgid "Hold, then attack or click to force an attack, including on targets you wouldn't normally attack."
+msgstr "按住後攻擊或點擊可強制攻擊，包括通常不會攻擊的目標。"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.45
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_EDITOR.45"
@@ -436816,6 +437581,26 @@ msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MORE"
 msgid "View additional options"
 msgstr "查看其他選項"
 
+#. STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_AUTO_SWAP_BUTTONS
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_AUTO_SWAP_BUTTONS"
+msgid "Move your buttons to the matching ones on the other Joy-Con 2 when you hold the Joy-Con 2 (L) as your mouse."
+msgstr "將Joy-Con 2 (L)用作鼠標時，把按鍵功能移到另一個Joy-Con 2上的對應按鍵。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_CONTROLS
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_CONTROLS"
+msgid "When a Joy-Con 2 acts as a mouse. Auto follows the Joy-Con 2 on and off the surface, Always keeps mouse controls on while a Joy-Con 2 mouse is connected, and Never keeps the Joy-Con 2 controllers in regular controller mode."
+msgstr "設置Joy-Con 2何時用作鼠標。“自動”會根據Joy-Con 2是否放在平面上自動切換；“總是”會在Joy-Con 2鼠標連接期間始終啓用鼠標操作；“從不”則讓Joy-Con 2始終作為普通手柄使用。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_SWAP_STICKS
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_SWAP_STICKS"
+msgid "Swap which Joy-Con 2 stick walks your character and which controls the camera."
+msgstr "交換用於移動角色和控制視角的Joy-Con 2搖桿。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_SWITCH_DELAY
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MOUSE_SWITCH_DELAY"
+msgid "How long a Joy-Con 2 may be lifted off the surface before Auto switches back from mouse controls to the controller. A longer delay lets you pick the mouse up and reposition it without the controls changing. Only used by the Auto setting."
+msgstr "Joy-Con 2離開平面多長時間後，“自動”模式才會從鼠標操作切換回手柄操作。較長的延遲能讓你拿起鼠標調整位置，而不切換操作方式。僅在“自動”設置下生效。"
+
 #. STRINGS.UI.OPTIONS.TOOLTIPS.MOVEMENTPREDICTION
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MOVEMENTPREDICTION"
 msgid "Allows the game to predict your movements to compensate for any possible lag."
@@ -436841,6 +437626,16 @@ msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.POIDISPLAY"
 msgid "Hide all the Point of Interest Icons."
 msgstr "隱藏所有興趣點圖標。"
 
+#. STRINGS.UI.OPTIONS.TOOLTIPS.PREFER_INGAME_KEYBOARD_CONSOLE
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.PREFER_INGAME_KEYBOARD_CONSOLE"
+msgid "Choose when to use the In-Game Keyboard."
+msgstr "選擇何時使用遊戲內鍵盤。"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.PREFER_INGAME_KEYBOARD_CONSOLE_OUNCE
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.PREFER_INGAME_KEYBOARD_CONSOLE_OUNCE"
+msgid "Choose when to use the In-Game Keyboard. During GameShare, the host may not use the In-Game Keyboard and the guest may use the In-Game Keyboard, regardless of this setting."
+msgstr "選擇何時使用遊戲內鍵盤。在遊戲分享期間，無論此項如何設置，主機方都無法使用遊戲內鍵盤，而訪客可以使用遊戲內鍵盤。"
+
 #. STRINGS.UI.OPTIONS.TOOLTIPS.PROMOTIONS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.PROMOTIONS"
 msgid "Display store promotions in the main menus."
@@ -436850,6 +437645,11 @@ msgstr "在主目錄顯示商店促銷活動。"
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.REFRESHRATE"
 msgid "Customize how many times per second the game screen refreshes. (Fullscreen only)"
 msgstr "自訂遊戲螢幕每秒的刷新率。(僅全屏模式)"
+
+#. STRINGS.UI.OPTIONS.TOOLTIPS.RENDERQUALITY
+msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.RENDERQUALITY"
+msgid "Performance lowers the world's render resolution when the GPU is under load to keep the framerate smooth (the interface stays sharp); Quality always renders at full resolution."
+msgstr "“性能”會在GPU負載較高時降低世界的渲染分辨率，以保持幀率流暢（界面依然清晰）；“質量”則始終以全分辨率渲染。"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.RESOLUTION
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.RESOLUTION"
@@ -437976,6 +438776,11 @@ msgctxt "STRINGS.UI.PREMIUM_ONLINE.CANCEL"
 msgid "Cancel"
 msgstr "取消"
 
+#. STRINGS.UI.PREMIUM_ONLINE.INVITE_REQUIRED_BODY
+msgctxt "STRINGS.UI.PREMIUM_ONLINE.INVITE_REQUIRED_BODY"
+msgid "Joining a friend's game requires an active\n%s membership."
+msgstr "加入好友的遊戲必須擁有有效的\n%s 會員身份。"
+
 #. STRINGS.UI.PREMIUM_ONLINE.MEMBERSHIP_REQUIRED_BODY
 msgctxt "STRINGS.UI.PREMIUM_ONLINE.MEMBERSHIP_REQUIRED_BODY"
 msgid "Online play requires an active\n%s membership.\n\nIf you do not wish to play Online, please choose an offline mode from the Connection setting."
@@ -438033,7 +438838,7 @@ msgstr "一起玩"
 
 #. STRINGS.UI.PRESENCE.SESSION_NOT_FOUND_BODY
 msgctxt "STRINGS.UI.PRESENCE.SESSION_NOT_FOUND_BODY"
-msgid "The session you are trying to join is no longer available"
+msgid "The session you are trying to join is no longer available."
 msgstr "你嘗試加入的會話已經不再可用了"
 
 #. STRINGS.UI.PRESENCE.SESSION_NOT_FOUND_TITLE
@@ -438330,6 +439135,16 @@ msgstr "看起來你的日期和時間不正確。也許你在其他遊戲中進
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SHOP_EPOCH_WRONG_TITLE"
 msgid "Incorrect System Time"
 msgstr "系統時間錯誤"
+
+#. STRINGS.UI.PURCHASEPACKSCREEN.STORE_EMPTY
+msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.STORE_EMPTY"
+msgid "There are no chests available in the store right now."
+msgstr "商店目前沒有可購買的箱子。"
+
+#. STRINGS.UI.PURCHASEPACKSCREEN.STORE_UNAVAILABLE
+msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.STORE_UNAVAILABLE"
+msgid "The store is currently unavailable. Please try again later."
+msgstr "商店當前不可用。請稍後再試。"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.TITLE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.TITLE"
@@ -439858,8 +440673,8 @@ msgstr "更改世界模式"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.CHANGE_MODE_TO_OFFLINE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.CHANGE_MODE_TO_OFFLINE"
-msgid "This world was last played online. Do you want to change it to an offline world? Only players on your local network will be able to join. Your skins and characters still work but gifts will be unavailable."
-msgstr "這個世界上次以在線模式遊玩。是否改為離線世界？只有與你處於同一局域網的玩家才能加入。你的皮膚和角色仍可使用，但無法獲得禮物。"
+msgid "This world was last played online. Do you want to change it to an offline world? Only players on your local network will be able to join."
+msgstr "該世界上次以在線模式遊玩。是否要將其改為離線世界？只有你局域網上的玩家可以加入。"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.CHANGE_MODE_TO_ONLINE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.CHANGE_MODE_TO_ONLINE"
@@ -440305,6 +441120,16 @@ msgstr "僅限朋友"
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.LOCAL"
 msgid "Local Only"
 msgstr "僅限本地"
+
+#. STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.LOCAL_LAN
+msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.LOCAL_LAN"
+msgid "LAN"
+msgstr "局域網"
+
+#. STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.LOCAL_WIRELESS
+msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.LOCAL_WIRELESS"
+msgid "Local Wireless"
+msgstr "本地無線"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.PUBLIC
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.PRIVACY.PUBLIC"
@@ -440855,6 +441680,11 @@ msgstr "晚"
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.LATE_SEASON_2"
 msgid ""
 msgstr ""
+
+#. STRINGS.UI.SERVERLISTINGSCREEN.LOCAL_WIRELESS
+msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.LOCAL_WIRELESS"
+msgid "Local Wireless"
+msgstr "本地無線"
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.LOGOUT
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.LOGOUT"
@@ -441786,6 +442616,46 @@ msgctxt "STRINGS.UI.SNOWMAN_DECORATING_POPUP.SET"
 msgid "Done!"
 msgstr "好了！"
 
+#. STRINGS.UI.SOFTWARE_KEYBOARD.BACKSPACE
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.BACKSPACE"
+msgid "Backspace"
+msgstr "倒退鍵"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.CANCEL
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.CANCEL"
+msgid "Cancel"
+msgstr "取消"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.LEFT
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.LEFT"
+msgid "Left"
+msgstr "左方向鍵"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.OK
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.OK"
+msgid "OK"
+msgstr "好的"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.RIGHT
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.RIGHT"
+msgid "Right"
+msgstr "右方向鍵"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.SELECT
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.SELECT"
+msgid "Select"
+msgstr "選擇"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.SHIFT
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.SHIFT"
+msgid "Shift"
+msgstr "Shift"
+
+#. STRINGS.UI.SOFTWARE_KEYBOARD.SPACE
+msgctxt "STRINGS.UI.SOFTWARE_KEYBOARD.SPACE"
+msgid "Space"
+msgstr "空白鍵"
+
 #. STRINGS.UI.SPECIAL_EVENT_NAMES.CROW_CARNIVAL
 msgctxt "STRINGS.UI.SPECIAL_EVENT_NAMES.CROW_CARNIVAL"
 msgid "Midsummer Cawnival"
@@ -441861,6 +442731,16 @@ msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_CONTROLLER_DISCONNECTED"
 msgid "CONTROLLER 2 DISCONNECTED"
 msgstr "手柄2已斷開"
 
+#. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_EULA_PROMPT_POSTFIX
+msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_EULA_PROMPT_POSTFIX"
+msgid "TO SIGN THE AGREEMENT"
+msgstr "簽署協議"
+
+#. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_EULA_PROMPT_PREFIX
+msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_EULA_PROMPT_PREFIX"
+msgid "PRESS"
+msgstr "按"
+
 #. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_PRESS_START_POSTFIX
 msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_PRESS_START_POSTFIX"
 msgid "TO JOIN"
@@ -441868,6 +442748,16 @@ msgstr "如需加入，請"
 
 #. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_PRESS_START_PREFIX
 msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_PRESS_START_PREFIX"
+msgid "PRESS"
+msgstr "按"
+
+#. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_SIGN_IN_PROMPT_POSTFIX
+msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_SIGN_IN_PROMPT_POSTFIX"
+msgid "TO SIGN IN"
+msgstr "登錄"
+
+#. STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_SIGN_IN_PROMPT_PREFIX
+msgctxt "STRINGS.UI.SPLITSCREEN_REGISTRATION.PLAYER_2_SIGN_IN_PROMPT_PREFIX"
 msgid "PRESS"
 msgstr "按"
 

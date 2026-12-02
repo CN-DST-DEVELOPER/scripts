@@ -24,6 +24,10 @@ end
 local function onhit(inst)
     if not inst:HasTag("burnt") then
         inst.AnimState:PlayAnimation("hit")
+        if inst.glow_fx ~= nil then
+            inst.glow_fx.AnimState:PlayAnimation("hit")
+            inst.glow_fx.AnimState:PushAnimation("idle", true)
+        end
         if inst.components.prototyper.on then
             inst.AnimState:PushAnimation("proximity_loop", true)
         else
@@ -35,6 +39,13 @@ end
 local function onturnoff(inst)
     if not inst:HasTag("burnt") then
         inst.AnimState:PushAnimation("idle", false)
+    end
+end
+
+local function onburntup(inst)
+    if inst.glow_fx ~= nil then
+        inst.glow_fx:Remove()
+        inst.glow_fx = nil
     end
 end
 
@@ -121,6 +132,7 @@ local function fn()
     inst.components.hauntable:SetHauntValue(TUNING.HAUNT_TINY)
 
     inst:ListenForEvent("onbuilt", onbuilt)
+    inst:ListenForEvent("burntup", onburntup)
 
     MakeLargeBurnable(inst, nil, nil, true)
     MakeLargePropagator(inst)

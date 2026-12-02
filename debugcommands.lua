@@ -5320,6 +5320,8 @@ function d_spawnitemswithskins(releasegroup)
     local BADITEMSTOSPAWN = {
         ["boat"] = true,
         ["boat_grass"] = true,
+        ["webber_beard"] = true,
+        ["wilson_beard"] = true,
     }
     for _, character in ipairs(DST_CHARACTERLIST) do
         BADITEMSTOSPAWN[character] = true

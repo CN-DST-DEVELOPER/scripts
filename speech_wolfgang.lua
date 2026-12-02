@@ -5531,6 +5531,7 @@ return{
         RECORD_WORKTOBEDONE = "Music for make big muscles.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "We listen together, yes?",
         RECORD_BALATRO = "Song make Wolfgang shoulders bounce.",
+        RECORD_ADVENT = "Is giving Wolfgang the happy feelings.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Floor is making sounds!",
 

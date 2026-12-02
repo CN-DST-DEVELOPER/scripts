@@ -5550,6 +5550,7 @@ return{
         RECORD_WORKTOBEDONE = "Oh dear, what have we here?", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Thrilling and chilling!",
         RECORD_BALATRO = "A game is always good for the soul!",
+        RECORD_ADVENT = "It fills my ears with holiday cheer!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "This floor is soundly built, hyuyu!",
 

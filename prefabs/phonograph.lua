@@ -1,6 +1,6 @@
 local assets =
 {
-    Asset("ANIM", "anim/phonograph.zip"),
+    Asset("ANIM", "anim/decor_phonograph.zip"),
     Asset("INV_IMAGE", "phonograph"),
     Asset("MINIMAP_IMAGE", "phonograph"),
 }
@@ -147,7 +147,7 @@ local function fn()
     MakeInventoryPhysics(inst)
 
     inst.AnimState:SetBank("phonograph")
-    inst.AnimState:SetBuild("phonograph")
+    inst.AnimState:SetBuild("decor_phonograph")
     inst.AnimState:PlayAnimation("idle", false)
 
     inst:AddTag("structure")

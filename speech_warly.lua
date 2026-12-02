@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "What a sweet sound it makes.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "It really sets the mood.",
         RECORD_BALATRO = "Reminds me of fun times.",
+        RECORD_ADVENT = "Oh Maman... I'm sorry I can't spend the holiday with you.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "It's a mystery to me.",
 

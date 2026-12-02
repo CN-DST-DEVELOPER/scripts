@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "It makes us want to do a little dance!", -- Unused.
         RECORD_HALLOWEDNIGHTS = "We want candy.",
         RECORD_BALATRO = "It makes us happy!",
+        RECORD_ADVENT = "Winter's Feast is finally here!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "We love puzzles!",
 

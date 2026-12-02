@@ -5534,6 +5534,7 @@ return{
         RECORD_WORKTOBEDONE = "I wonder if father still listens to his record collection.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Love it.",
         RECORD_BALATRO = "It brightens my mood, if only for a while.",
+        RECORD_ADVENT = "My heart... feels so warm... perhaps I'm ill?",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Abigail was better at these things.",
 

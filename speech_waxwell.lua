@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "Forgive me if I've lost my taste for music.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Ugh, no more.",
         RECORD_BALATRO = "The jovial sound invades my mind. Keep it off.",
+        RECORD_ADVENT = "Bah. Sentimental nonsense.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Rather devious.",
 

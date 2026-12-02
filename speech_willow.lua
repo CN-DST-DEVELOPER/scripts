@@ -5537,6 +5537,7 @@ return{
         RECORD_WORKTOBEDONE = "It's always nice to have some music while you're busy burning stuff.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "This track makes me feel... mischievous.",
         RECORD_BALATRO = "This song is kind of mesmerizing.",
+        RECORD_ADVENT = "The holidays aren't so bad around here.",
 
         ARCHIVE_ORCHESTRINA_MAIN = "It won't burn? Well, I'm out of ideas.",
 

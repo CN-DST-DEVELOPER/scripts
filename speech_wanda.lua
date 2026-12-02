@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "I prefer their later work.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "This takes me back.",
         RECORD_BALATRO = "I've heard it before and I'll hear it again.",
+        RECORD_ADVENT = "Is it Winter's Feast again, already?",
 
         ARCHIVE_ORCHESTRINA_MAIN = "What an intricate design.",
 

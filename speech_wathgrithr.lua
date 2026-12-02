@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "Music is nourishment for thy soul!", -- Unused.
         RECORD_HALLOWEDNIGHTS = "A serenade for the ghosts and ghouls.",
         RECORD_BALATRO = "'Tis a ballad of good hap!",
+        RECORD_ADVENT = "One cannot celebrate without rousing music!",
 
         ARCHIVE_ORCHESTRINA_MAIN = "What if I just stab it?",
 

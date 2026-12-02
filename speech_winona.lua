@@ -5536,6 +5536,7 @@ return{
         RECORD_WORKTOBEDONE = "Work up a sweat with this one.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Gives me the heebie jeebies.",
         RECORD_BALATRO = "That's just plain fun!",
+        RECORD_ADVENT = "Happy Winter's Feast, Charlie...",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Some mighty complicated engineering went into this.",
 

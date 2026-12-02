@@ -5530,6 +5530,7 @@ return{
         RECORD_WORKTOBEDONE = "Don't like. Next.", -- Unused.
         RECORD_HALLOWEDNIGHTS = "Like this one.",
         RECORD_BALATRO = "Again!",
+        RECORD_ADVENT = "It present time now?",
 
         ARCHIVE_ORCHESTRINA_MAIN = "Why floor make weird sounds, florp?",
 
